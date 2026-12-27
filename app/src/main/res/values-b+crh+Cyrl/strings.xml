@@ -41,7 +41,7 @@
     <string name="agent_symbian">Symbian</string>
     <string name="agent_custom">Озь аяры</string>
     <string name="confirm_download_file">Бу файлны индирмек истейсинъизми?</string>
-    <string name="warning">Тенбие</string>
+    <string name="warning">Тенби</string>
     <string name="custom_homepage">Озь баш саифенъиз</string>
     <string name="webpage">Веб-саифе</string>
     <string name="title">Серлева</string>
@@ -54,7 +54,7 @@
     <string name="find_in_page">Саифеде тап</string>
     <string name="download_pending">Индирме башлана…</string>
     <string name="cannot_download">Тек http ве https адреслеринден индирмек мумкюн.</string>
-    <string name="bookmarks_imported">%1$d саифе ишарети италь этильди</string>
+    <string name="bookmarks_imported">%1$d саифе ишарети импорт этильди</string>
     <string name="custom_url">Озь URL адресинъиз</string>
     <string name="baidu">Baidu</string>
     <string name="shenma">ShenMa</string>
@@ -79,9 +79,9 @@
     <string name="image_off">Ресимлерни блокла</string>
     <string name="image_on">Ресимлерни косьтер</string>
     <string name="file_chooser">Файл сайлав</string>
-    <string name="import_bookmarks">Саифе ишаретлерини италь эт</string>
-    <string name="export_bookmarks_to">Саифе ишаретлерини шу ерге ихрадж эт: %1$s</string>
-    <string name="bookmark_import_failed">Саифе ишаретлерини файлдан италь этмек мумкюн олмады!</string>
+    <string name="import_bookmarks">Саифе ишаретлерини импорт эт</string>
+    <string name="export_bookmarks_to">Саифе ишаретлерини шу ерге экспорт эт: %1$s</string>
+    <string name="bookmark_import_failed">Саифе ишаретлерини файлдан импорт этмек мумкюн олмады!</string>
     <string name="bookmark_added_successfully">Саифе ишарети къошулды</string>
     <string name="press_again_to_exit">Чыкъмакъ ичюн бир кере даа басынъыз</string>
     <string name="notice">Хабер</string>
@@ -90,7 +90,7 @@
     <string name="volume">Саифени сес тушларынен тайдыр</string>
     <string name="msg_intent">Сайткъа уйгъуламанъызны ачмагъа изин берильсинми?</string>
     <string name="setting_default">Эсас браузер оларакъ бельгиле</string>
-    <string name="clear_defaults">Ог бельгилемелерни темизленъиз</string>
+    <string name="clear_defaults">Стандарт сазламаларны темизленъиз</string>
     <string name="copy_url_successful">Багъланты копияланды</string>
     <string name="copy_text_successful">Метин копияланды</string>
     <string name="copy_image_successful">Ресим копияланды</string>
@@ -115,7 +115,7 @@
     <string name="settings_about">Программа акъкъында</string>
     <string name="url_box">Адрес сатырынынъ мундериджеси</string>
     <string name="url_box_domain">Домен</string>
-    <string name="desktop_site">Сайтнынъ бильгисаяр ичюн версиясы</string>
+    <string name="desktop_site">Сайтнынъ компьютер ичюн версиясы</string>
     <string name="mobile_site">Сайтнынъ мобиль версиясы</string>
     <string name="view_source">Саифенинъ кодуны косьтер</string>
     <string name="translate">Терджиме эт</string>
@@ -144,7 +144,7 @@
     <string name="data_cookies">Cookie файллары (эсапкъа кирюв вазиети)</string>
     <string name="data_cleared">Малюмат темизленди</string>
     <string name="settings_skin">Корюнишни сазла</string>
-    <string name="default_set">Ог бельгилеме</string>
+    <string name="default_set">Стандарт</string>
     <string name="picture">Ресим</string>
     <string name="text">Метин</string>
     <string name="html_code">HTML коду</string>
@@ -189,8 +189,8 @@
     <string name="exit_fullscreen">Там экрандан чыкъ</string>
     <string name="settings_general">Умумий</string>
     <string name="no_bookmark">Саифе ишаретлери ёкъ</string>
-    <string name="import_or_export_bookmarks">Саифе ишаретлерини италь ве ихрадж эт</string>
-    <string name="export_bookmarks">Саифе ишаретлерини ихрадж эт</string>
+    <string name="import_or_export_bookmarks">Саифе ишаретлерини импорт ве экспорт эт</string>
+    <string name="export_bookmarks">Саифе ишаретлерини экспорт эт</string>
     <string name="back_forward_gesture">Кери ве илери кечюв ишарети</string>
     <string name="toolbar_settings_hint">Узун басыш амелини сайламакъ ичюн токъунынъыз, оны корьмек ичюн басып турынъыз. Тайдырув амелини сайламакъ ичюн пармагъынъызны тайдырынъыз.</string>
     <string name="modify">Денъиштир</string>
@@ -218,10 +218,867 @@
     <string name="edit_favorite">Сайлангъан элементни денъиштир</string>
     <string name="custom_css_special">Озь CSS кодунъыз</string>
     <string name="force_enable_zoom">Меджбурий буютювге изин бер</string>
-    <string name="import_data">Малюматны италь эт</string>
-    <string name="import_data_failed">Малюматны италь этмек мумкюн олмады!</string>
+    <string name="import_data">Малюматны импорт эт</string>
+    <string name="import_data_failed">Малюматны импорт этмек мумкюн олмады!</string>
+    <string name="import_data_succeeded">Малюмат мувафакъиетнен импорт этильди!</string>
+    <string name="import_data_encrypted_skipped_wrong_password">Пароль янълыш. Шифреленген малюмат импорт этильмеди.</string>
+    <string name="export_data">Малюматны экспорт эт</string>
+    <string name="export_data_to">Малюматны шу ерге экспорт эт: %1$s</string>
+    <string name="always_restore">Эр вакъыт кери кетир</string>
+    <string name="ask_first">Эввель сора</string>
+    <string name="disable_restore">Кери кетирме</string>
+    <string name="data_file">Малюмат экспорты</string>
+    <string name="restore_tabs_hint_settings">Гизли режимде секмелер кери кетирильмез.</string>
+    <string name="web_page_debug">Веб-саифелерде хата айыкълавны ач</string>
+    <string name="web_page_debug_info">Телефонынъызны компьютерге багълап, Chrome (PC) ичинде chrome://inspect адреси вастасынен веб-саифедеки хаталарны айыкълай билесиз. Эввель Къошма алетлер &gt; Ишлеп чыкъарыджы алетлери менюсинде USB вастасынен хата айыкълавны ачмакъны унутманъыз.</string>
+    <string name="re_download">Янъыдан индир</string>
+    <string name="copy_download_link">Индирме багълантысыны копияла</string>
+    <string name="download_failed">Индирмек мумкюн олмады</string>
+    <string name="view">Косьтер</string>
+    <string name="confirm_delete_downloading_task">Индирильген файл да силинеджек. Эминсинъизми?</string>
+    <string name="confirm_delete_downloaded_task">Бу индирме вазифеси силинсинми?</string>
+    <string name="delete_downloaded_file">Индирильген файлнен берабер</string>
+    <string name="popup_blocked">Ачылгъан пенджере блокланды</string>
+    <string name="allow_popup">Бир кере изин бер</string>
+    <string name="system_download_manager">Системанынъ индирмелер идареджиси</string>
+    <string name="play_with">Бунынънен ойнат…</string>
+    <string name="show_sniffer_btn_automatically">Ресурс къыдырув дёгмесини автоматик косьтер</string>
+    <string name="open_file_failed">Файлны ачмакъ ичюн уйгъун программа тапылмады</string>
+    <string name="chinese_server">Чин сервери</string>
+    <string name="global_server">Дюнья сервери</string>
+    <string name="delete_bookmark_folder">%1$s папкасы ве ичиндеки саифе ишаретлери силинеджек.</string>
+    <string name="new_item">Янъы</string>
+    <string name="rule_blocked">Блокланды: %1$s\nДенъишикликни къулланмакъ ичюн саифени янъыланъыз.</string>
+    <string name="rule_unblocked">Блоктан чыкъарылды: %1$s\nДенъишикликни къулланмакъ ичюн саифени янъыланъыз.</string>
+    <string name="block_3rd_party_cookies">Учюнджи тарафларнынъ cookie файлларыны блокла</string>
+    <string name="enable_site_conf">%1$s ичюн сайт сазламаларыны ач</string>
+    <string name="site_conf">Сайт сазламалары</string>
+    <string name="ui_simple_top">Алетлер панели юкъарыда</string>
+    <string name="ui_simple_bottom">Алетлер панели ашагъыда</string>
+    <string name="file_does_not_exist">Бойле бир файл ёкъ</string>
+    <string name="message_from">%1$s тарафындан хабер</string>
+    <string name="filter_subscriptions">Сюзгюч абонеликлери</string>
+    <string name="filter_subscriptions_description">Adblock Plus сюзгюч джедвеллерине абоне ол</string>
+    <string name="filter_subscription_exists">Бу сюзгючке затен абонесинъиз.</string>
+    <string name="custom_filters">Озь сюзгючлеринъиз</string>
+    <string name="custom_filters_description">Озь сюзгючлеринъиз ве бельгилеген рекламаларынъыз дахиль</string>
+    <string name="custom_filter">Озь сюзгючинъиз</string>
+    <string name="add_filter_subscription">Сюзгюч абонелиги къош</string>
+    <string name="edit_filter_subscription">Сюзгюч абонелигини денъиштир</string>
+    <string name="update_filter_subscriptions_completed">Сюзгюч абонеликлери янъыланды.</string>
+    <string name="has_not_been_updated">янъыланмады</string>
+    <string name="just_now">шимди</string>
+    <string name="url_is_invalid">URL адреси янълыш.</string>
+    <string name="simple_guide_of_writing_rule">Via Adblock Plus сюзгючлерининъ эмен эписини дестеклей.
+        \nexample.com сайтындан кельген талеплерни блокламакъ ичюн бойле бир сюзгюч къуллана билесиз:
+        \n||example.com^ (я да тек: example.com)
+        \n\nЙылдызчыкъ къулланмакъ мумкюн, меселя:
+        \n||example.com/js/ads_*.js
+        \n\nВеб-саифе элементлери ичюн бойле бир сюзгюч къулланынъыз:
+        \nexample.com###ad
+        \n\nАйры талеплерни блоктан чыкъармакъ ичюн бойле бир сюзгюч къуллана билесиз:
+        \n@@||example.com^</string>
+    <string name="help">Ярдым</string>
+    <string name="learn_more">Этрафлы малюмат</string>
+    <plurals name="filters">
+        <item quantity="zero">0 сюзгюч</item>
+        <item quantity="one">1 сюзгюч</item>
+        <item quantity="other">%d сюзгюч</item>
+    </plurals>
+    <string name="updated_">Янъыланды: %1$s</string>
+    <string name="filter_subscription_info">%1$s, %2$s</string>
+    <string name="enable_built_in_filters">Къурулгъан сюзгючлерни ач</string>
+    <string name="enable_built_in_filters_description">Къурулгъан сюзгючлер тек кениш таркъалгъан рекламаларны блоклай</string>
+    <string name="update">Янъыла</string>
+    <string name="bookmarks_exported_successfully">Саифе ишаретлери мувафакъиетнен экспорт этильди</string>
+    <string name="data_exported_successfully">Малюмат мувафакъиетнен экспорт этильди</string>
+    <string name="privacy_policy">Гизлилик сиясети</string>
+    <string name="terms_of_use">Къулланув шартлары</string>
+    <string name="welcome">Хош кельдинъиз!</string>
+    <string name="agreement_short">Хызметимизни къулланмагъа башламаздан эввель бутюн шартларнен разы олып, оларны къабул этмелисинъиз.</string>
+    <string name="agree_and_continue">Разым</string>
+    <string name="disagree">Разы дегилим</string>
+    <string name="exit">Чыкъ</string>
+    <string name="select_all">Эписини сайла</string>
+    <string name="open_source_licenses">Ачыкъ менба коду лицензиялары</string>
+    <string name="debugging_info">Хата айыкълав малюматы</string>
+    <string name="join_qq_group">QQ группасына къошул</string>
+    <string name="join_telegram_group">Telegram группасына къошул</string>
+    <string name="paste_and_go">Япыштыр ве кеч</string>
+    <string name="night_filter_for_web_contents">Веб-саифелер ичюн гедже сюзгючи</string>
+    <string name="force_dark_mode_for_web_contents">Веб-саифелерни меджбурий оларакъ къарарт</string>
+    <string name="force_dark_mode_for_web_contents_description">Бу функция ачыкъ олса, саифелер меджбурий оларакъ къарартылыр. Бу себептен базы саифелер догъру чалышмай биле.</string>
+    <string name="require_javascript_enabled">Бу аяр JavaScript ачыкъ олгъанда чалыша.</string>
+    <string name="keyboard_shortcuts">Туш бирикмелери</string>
+    <string name="export_data_description">Саифе ишаретлерини, сазламаларны, скриптлерни ве реклама сюзгючлерини экспорт эт</string>
+    <string name="language">Тиль</string>
+    <string name="restart_to_take_effect">Денъишиклик программаны бир даа ачкъанда амельге кечеджек. Шимди къулланмакъ ичюн программа янъыдан башлатылсынмы?</string>
+    <string name="more">Даа зияде</string>
+    <string name="sort_order">Сыралав тертиби</string>
+    <string name="sort_by_oldest_first">Эввель эскилери</string>
+    <string name="sort_by_newest_first">Эввель янъылары</string>
+    <string name="sort_by_alphabetical_order">Элифбе сырасына коре</string>
+    <string name="select_folder">Папканы сайла</string>
+    <string name="move">Ташы</string>
+    <string name="done">Азыр</string>
+    <string name="root_folder">Кок папка</string>
+    <string name="delete_item">%1$s силинеджек.</string>
+    <string name="clear_debug_logs">Хата айыкълав журналлары темизленеджек.</string>
+    <string name="password_will_be_deleted">%1$s сайтында %2$s ичюн сакълангъан пароль силинеджек.</string>
+    <string name="no_username">Къулланыджы ады ёкъ</string>
+    <string name="item_has_been_deleted">“%1$s” силинди</string>
+    <string name="undo">Кери ал</string>
+    <string name="opened_in_background">Янъы секме аркъа планда ачылды</string>
+    <string name="bookmark_added">Саифе ишарети къошулды</string>
+    <string name="confirm_allow_website_to_open_app">Сайткъа %1$s ачмагъа изин берильсинми?</string>
+    <string name="width">Кенишлик</string>
+    <string name="height">Юксеклик</string>
+    <string name="corner_radius">Коше радиусы</string>
+    <string name="adaptive">Уйгъунлашкъан</string>
+    <string name="favorites">Сайлангъанлар</string>
+    <string name="skin_search_bar">Къыдырув сатыры</string>
+    <string name="stroke_width">Черчиве къалынлыгъы</string>
+    <string name="stroke_opacity">Черчивенинъ шеффаф олмама дереджеси</string>
+    <string name="opacity">Шеффаф олмама дереджеси</string>
+    <string name="font_style">Шрифт усьлюби</string>
+    <string name="bold">Къалын</string>
+    <string name="italics">Италик</string>
+    <string name="clear_website_icon_cache">Сайт ишаретчиклерининъ кешини темизле</string>
+    <string name="clear_website_icon_cache_description">Баш саифедеки сайлангъан сайтларнынъ бутюн ишаретчиклери силинеджек. Эр бир ишаретчик аит олгъан сайткъа текрар киргенде янъыдан индириледжек.</string>
+    <string name="favorite_icon">Сайлангъан сайтнынъ ишаретчиги</string>
+    <string name="save">Сакъла</string>
+    <string name="reset_menu">Меню ильк алына къайтарыладжакъ.</string>
+    <string name="reset_context_menu">Контекст менюси ильк алына къайтарыладжакъ.</string>
+    <string name="reset_to_default_settings">Ильк сазламаларгъа къайтар</string>
+    <string name="manage_favorites">Сайлангъанларны идаре эт</string>
+    <string name="check_for_updates">Янъартмаларны тешкер</string>
+    <string name="download_file">Индир</string>
+    <string name="delete_hint">Силь (%1$d)</string>
+    <string name="follow_system_dark_mode_on">Системанынъ къаранлыкъ режимине уюв ачыкъ</string>
+    <string name="scoped_search">Къыдыр: %1$s</string>
+    <string name="add_shortcut">Къыскъа ёл къош</string>
+    <string name="need_shortcut_permission">Изин берильмеди. Сазламаларда бу программа ичюн “Баш экранда къыскъа ёллар ярат” изнини беринъиз.</string>
+    <string name="create_shortcut_successfully">%1$s ичюн къыскъа ёл яратылды</string>
+    <string name="update_shortcut_successfully">%1$s ичюн къыскъа ёл янъыланды</string>
+    <string name="today">Бугунь</string>
+    <string name="yesterday">Тюневин</string>
+    <string name="same_year_date_format">EEE, MMM dd</string>
+    <string name="default_date_format">EEE, MMM dd, yyyy</string>
+    <string name="view_certificate">Сертификатны косьтер</string>
+    <string name="certificate_info">Сертификат акъкъында малюмат</string>
+    <string name="certificate_detail"><![CDATA[
+        <b>Кимге берильди</b><br />
+        <b>Умумий ад (CN)</b><br />
+        %1$s
+        <br /><b>Тешкилят (O)</b><br />
+        %2$s
+        <br /><b>Тешкилят болюги (OU)</b><br />
+        %3$s
+        <br /><br /><b>Ким берди</b><br />
+        <b>Умумий ад (CN)</b><br />
+        %4$s
+        <br /><b>Тешкилят (O)</b><br />
+        %5$s
+        <br /><br /><b>Кечерлилик муддети</b><br />
+        <b>Берильген тарих</b><br />
+        %6$s
+        <br /><b>Муддетининъ битюв тарихи</b><br />
+        %7$s
+        <br />
+    ]]></string>
+    <string name="no_certificate">Сайтнынъ сертификаты ёкъ.</string>
+    <string name="site_conf_enabled">Сайт сазламалары (ачыкъ)</string>
+    <string name="do_not_sell_or_share">Малюматны сатма ве пайлашма</string>
+    <string name="do_not_sell_or_share_description">Гизлилигимни къорчаламакъ ичюн сайттан малюматымны сатмамасыны ве пайлашмамасыны риджа эт (теджрибе)</string>
+    <string name="email_me">Манъа e-mail ёлла</string>
+    <string name="scan_qr_code">QR кодуны тара</string>
+    <string name="scan_qr_code_from_image">Ресимдеки QR кодуны тара</string>
+    <string name="switch_flash">Фенерни ач я да къапат</string>
+    <string name="qr_code_scan_result">QR кодуны тарав нетиджеси</string>
+    <string name="qr_code_not_detected">QR коду тапылмады</string>
+    <string name="save_qr_code_successfully">QR коду галереягъа сакъланды</string>
+    <string name="description_with_number">%1$s (%2$d)</string>
+    <string name="last_hour">Сонъки бир саат</string>
+    <string name="today_and_yesterday">Бугунь ве тюневин</string>
+    <string name="last_seven_days">Сонъки 7 кунь</string>
+    <string name="all_time">Бутюн вакъыт</string>
+    <string name="history_will_be_cleared">Шу девирнинъ бакъув кечмиши темизленеджек: %1$s.</string>
+    <string name="save_as_pdf">PDF оларакъ сакъла</string>
+    <string name="export">Экспорт эт</string>
+    <string name="export_successfully">Мувафакъиетнен экспорт этильди</string>
+    <string name="stop_loading_description">Via ашагъыдаки саифенинъ юкленмесини токътатты:</string>
+    <string name="stop_loading_reason">Себеп шу сюзгючтир:</string>
+    <string name="continue_loading">Юклевни девам эт</string>
+    <string name="ask_to_allow_webpage_to_copy_text">%DOMAIN% сайтындан метинни копияламакъ истегенинъизге эминсинъизми?</string>
+    <string name="deny">Изин берме</string>
+    <string name="search_bar_style">Сатыр усьлюби</string>
+    <string name="search_bar_style_line">Сызыкъ</string>
+    <string name="search_bar_style_rectangle">Тюзкёшелик</string>
+    <string name="favorites_icon_style">Ишаретчик усьлюби</string>
+    <string name="favorites_icon_style_icon_first">Эввель ишаретчик</string>
+    <string name="favorites_icon_color">Ишаретчик тюсю</string>
+    <string name="favorites_icon_color_colorful">Ренкли</string>
+    <string name="search_location">Къыдырув ери</string>
+    <string name="address_bar">Адрес сатыры</string>
+    <string name="search_bar_effect">Сатыр эффекти</string>
+    <string name="search_bar_effect_blur">Буланыкъ</string>
+    <string name="transparent">Шеффаф</string>
+    <string name="search_part">Къыдырув къысмы</string>
+    <string name="hide">Гизле</string>
+    <string name="show">Косьтер</string>
+    <string name="background_color">Тюс</string>
+    <string name="image">Ресим</string>
+    <string name="favorites_clear_icons">Ишаретчиклерни темизле</string>
+    <string name="theme_color">Мевзу тюсю</string>
+    <string name="theme_color_dark">Къаранлыкъ</string>
+    <string name="theme_color_light">Ярыкъ</string>
+    <string name="processing_blob_data">Blob малюматы ишлене…</string>
+    <string name="blob_download_error">%1$s (B%2$02d)</string>
+    <string name="blob_error_unknown">Blob индирилемеди</string>
+    <string name="blob_error_source">Менба саифесинден индирмек мумкюн дегиль</string>
+    <string name="blob_error_fetch">Blob малюматы алынамады</string>
+    <string name="blob_error_read">Blob малюматы окъуламады</string>
+    <string name="blob_error_timeout">Blob малюматыны йибермек ичюн айырылгъан вакъыт битти</string>
+    <string name="blob_error_interrupted">Саифе денъишти, Blob индирмеси кесильди</string>
+    <string name="blob_error_cache">Blob кеш файлыны ишлемек мумкюн дегиль</string>
+    <string name="blob_error_data">Blob йиберюв малюматы янълыш</string>
+    <string name="tineye">TinEye</string>
+    <string name="wechat_official_account">WeChat ресмий эсабы</string>
+    <string name="wechat_scan_to_follow">“Via浏览器” ресмий эсабына абоне олмакъ ичюн WeChat иле таранъыз</string>
+    <string name="notification_channel_downloads">Ичиндекилерни индир</string>
+    <string name="notification_channel_foreground">Ог пландаки бильдириш</string>
+    <string name="download_progress">%1$s/%2$s</string>
+    <string name="download_progress_indeterminate">%1$s</string>
+    <string name="download_status_paused">Мувакъкъат токътатылды</string>
+    <string name="download_action_pause">Мувакъкъат токътат</string>
+    <string name="download_action_resume">Девам эт</string>
+    <string name="app_downloading_files">Via файлларны индире</string>
+    <string name="app_downloading_files_subtitle">Индирмелерни корьмек ичюн токъунынъыз</string>
+    <string name="built_in_download_manager">Къурулгъан индирмелер идареджиси</string>
+    <string name="deselect_all">Сайлавны лягъу эт</string>
+    <string name="confirm_delete_selected_download_tasks">Бу индирме вазифелери силинсинми (эписи %1$d)?</string>
+    <string name="file_name">Файл ады</string>
+    <string name="rename">Адыны денъиштир</string>
+    <string name="re_download_description">Мевджут файл силинеджек ве %1$s янъыдан индириледжек.</string>
+    <string name="share_image">Ресимни пайлаш</string>
+    <string name="copy_image">Ресимни копияла</string>
+    <string name="confirm_proceed_with_insecure_connection">%1$s иле багъланты эмниетли дегиль:\n%2$s\nКене де девам этильсинми?</string>
+    <string name="ssl_warning_dont_ask_again">Бу отурымда бир даа сорама</string>
+    <string name="ssl_warning_certificate_untrusted">Сертификат ишанчлы дегиль</string>
+    <string name="ssl_warning_certificate_date_invalid">Сертификатнынъ тарихи янълыш</string>
+    <string name="ssl_warning_certificate_expired">Сертификатнынъ муддети биткен</string>
+    <string name="ssl_warning_certificate_domain_mismatch">Сертификаттаки домен сайтнынъ доменине уйгъун кельмей</string>
+    <string name="ssl_warning_certificate_invalid">Сертификат кечерсиз</string>
+    <string name="ssl_warning_certificate_not_yet_valid">Сертификат даа къуветке кирмеди</string>
+    <string name="the_site">Сайт</string>
+    <string name="go_back">Кери къайт</string>
+    <string name="hide_popup_window">Ачылгъан пенджерени гизле</string>
+    <plurals name="open_tabs">
+        <item quantity="zero">0 секме</item>
+        <item quantity="one">1 секме</item>
+        <item quantity="other">%d секме</item>
+    </plurals>
+    <string name="qr_code">QR коду</string>
+    <string name="download_speed_unknown">Малюмат ёкъ</string>
+    <string name="download_eta_unknown">-</string>
+    <plurals name="hours_left">
+        <item quantity="zero">0 саат къалды</item>
+        <item quantity="one">1 саат къалды</item>
+        <item quantity="other">%d саат къалды</item>
+    </plurals>
+    <plurals name="mins_left">
+        <item quantity="zero">0 дакъкъа къалды</item>
+        <item quantity="one">1 дакъкъа къалды</item>
+        <item quantity="other">%d дакъкъа къалды</item>
+    </plurals>
+    <plurals name="secs_left">
+        <item quantity="zero">0 сание къалды</item>
+        <item quantity="one">1 сание къалды</item>
+        <item quantity="other">%d сание къалды</item>
+    </plurals>
+    <string name="ignore_site_message_for_a_minute">Бу сайтнынъ хаберини бир дакъкъа косьтерме</string>
+    <string name="download_status_waiting_for_network">Агъ беклене</string>
+    <string name="download_failed_with_reason">Индирмек мумкюн олмады: %1$s</string>
+    <string name="remove_identifying_headers">Кимликни бельгилеген серлеваларны силь</string>
+    <string name="remove_identifying_headers_description">Бу аяр ачыкъ олса, X-Requested-With ве X-Wap-Profile серлевалары бош къалыр. Бу себептен базы саифелер догъру чалышмай биле.</string>
+    <string name="agent_windows_chrome">Windows (Chrome)</string>
+    <string name="agent_windows_ie11">Windows (IE 11)</string>
+    <string name="agent_android_phone">Android (телефон)</string>
+    <string name="agent_android_tablet">Android (планшет)</string>
+    <string name="agent_ipad">iPad</string>
+    <string name="agent_osx">macOS</string>
+    <string name="toutiao">Toutiao</string>
+    <string name="download_filter_all">Эписи</string>
+    <string name="download_filter_others">Башкъалары</string>
+    <string name="download_filter_documents">Весикъалар</string>
+    <string name="download_filter_video">Видео</string>
+    <string name="download_filter_apk">APK</string>
+    <string name="download_filter_audio">Аудио</string>
+    <string name="download_filter_archives">Архивлер</string>
+    <string name="simple_guide_of_writing_userscript"><![CDATA[
+        <b>Метамалюмат блоку</b><br />
+        Метамалюмат шу форматта олмалы:<br />
+        <tt>
+        // ==UserScript==<br />
+        // @key value<br />
+        // ==/UserScript==
+        </tt>
+        <br /><br />
+        <b><tt>@name</tt></b>: Къулланыджы скриптининъ ады.
+        <br /><br />
+        <b><tt>@namespace</tt></b>: <tt>@namespace</tt> ве <tt>@name</tt> бир арада къулланыджы скриптининъ бирден-бир кимлигини бельгилей.
+        <br /><br />
+        <b><tt>@match/@exclude-match</tt></b>: Скриптнинъ чалыштырылып чалыштырылмайджагъыны бельгилеген къаиделер. <tt>@match</tt> къулланмакъ тевсие этиле, <tt>@include</tt> эскирген.
+        <br /><br />
+        <b><tt>@include/@exclude</tt></b>: Скриптнинъ чалыштырылып чалыштырылмайджагъыны бельгилевнинъ эски усулы.
+        <br /><br />
+        <b><tt>@noframes</tt></b>: Скриптни тек энъ юкъары севиедеки саифеде чалыштыр. Фреймлерде ве ички фреймлерде чалыштырма. Бу тег къыймет алмай.
+        <br /><br />
+        <b><tt>@version</tt></b>: Къулланыджы скриптининъ версиясы.
+        <br /><br />
+        <b><tt>@description</tt></b>: Къулланыджы скриптининъ тарифи.
+        <br /><br />
+        <b><tt>@author</tt></b>: Къулланыджы скриптининъ муэллифи.
+        <br /><br />
+        <b><tt>@require</tt></b>: Скрипт ичюн керекли менба. Меселя, <br /><tt>// @require https://my.cdn.com/jquery.js</tt>.
+        <br /><br />
+        <b><tt>@run-at</tt></b>: Скриптнинъ не вакъыт чалыштырыладжагъыны бельгилей. <tt>document-start</tt> саифе юкленмезден эвель, <tt>document-end</tt> саифе юкленгенден сонъ, <tt>document-idle</tt> исе саифе бош тургъан вакъытта скриптни къоша.
+        <br /><br />
+        <b><tt>@grant</tt></b>: Скрипт чалышкъанда анги махсус GM_* API функцияларыны къулланмагъа изин бериледжегини бельгиленъиз.<br />
+        <br /><br />
+        <b><tt>@downloadURL</tt></b>: Скриптни индирмек ичюн URL адреси.
+        <br /><br />
+        <b><tt>@supportURL</tt></b>: Скриптнинъ ярдым саифесининъ URL адреси.
+        <br /><br />
+        <b><tt>@homepageURL</tt></b>: Скриптнинъ баш саифесининъ URL адреси.
+        <br /><br />
+        <b>GM_* API функциялары</b><br />
+        <tt>GM_*</tt> Via берген махсус API функцияларыдыр. Шимди шу функциялар дестеклене: <br/>
+        <tt>GM_getValue/GM_setValue/GM_deleteValue/GM_listValues/GM_getResourceText/GM_getResourceURL/GM_addElement/GM_addStyle/GM_setClipboard/GM_xmlhttpRequest/GM_download/GM_registerMenuCommand/GM_unregisterMenuCommand</tt>.
+        <br /><br />
+        <b>Уйгъунлыкъны тешкерюв</b><br />
+        <tt>@match</tt> URL адресининъ уйгъунлыкъ къаидесини бельгилей. <tt>@exclude-match</tt> исе уйгъун кельген адреслерни <tt>@exclude</tt> киби истисна эте.
+        <br /><br />
+        Меселя:<br />
+        <tt>
+        // @match https://www.google.com/something <br />
+        // @match https://www.google.com/any/* <br />
+        // @exclude-match https://www.google.com/any/not_me
+        </tt>
+        <br /><br />
+    ]]></string>
+    <string name="install_script_successfully">“%1$s” мувафакъиетнен къурулды!</string>
+    <string name="install_script_failed_unknown">“%1$s” къуруламады!</string>
+    <string name="install_script_failed_dependency_error">“%1$s” ичюн керекли файл индирилемеди!</string>
+    <string name="install_script">Скриптни къур</string>
+    <string name="confirm_install_script">“%1$s” (%2$s) скриптини къурмакъ истегенинъизге эминсинъизми?</string>
+    <string name="reinstall_script">Скриптни янъыдан къур</string>
+    <string name="confirm_reinstall_script">“%1$s” (%2$s) скриптини янъыдан къурмакъ истегенинъизге эминсинъизми?</string>
+    <string name="update_script">Скриптни янъыла</string>
+    <string name="confirm_update_script">“%1$s” (%2$s -&gt; %3$s) скриптини янъыламакъ истегенинъизге эминсинъизми?</string>
+    <string name="parsing_script">Скрипт талиль этиле…</string>
+    <string name="add_metadata_block">Метамалюмат блокуны къош</string>
+    <string name="confirm_add_metadata_block">Скриптте метамалюмат блоку ёкъ, онынъ ичюн скриптни сакъламакъ мумкюн дегиль. Стандарт метамалюмат блоку къошулсынмы?</string>
+    <string name="confirm_close_all_tabs_before_disabling_incognito_mode">Гизли режимни къапатмаздан эввель бутюн секмелер къапатылсынмы?</string>
+    <string name="close">Къапат</string>
+    <string name="keep">Ачыкъ къалдыр</string>
+    <string name="folder_with_name">%1$s папкасы</string>
+    <string name="splash_agreement">Via браузерини къулланаракъ %1$s ве %2$s иле разы оласынъыз.</string>
+    <string name="view_cookies">Cookie файлларыны косьтер</string>
+    <string name="cookies_for_site">%1$s ичюн cookie файллары</string>
+    <string name="no_cookies">Cookie файллары ёкъ.</string>
+    <string name="cookies_for_site_cleared">%1$s ичюн cookie файлларынынъ ичи бошатылды</string>
+    <string name="site_does_not_support_resource_sniffing">Бу сайтта ресурсларны тапув функциясы чалышмай</string>
+    <string name="expand_text">Метинни ач</string>
+    <string name="collapse_text">Метинни къыскъарт</string>
+    <string name="clear_text">Метинни темизле</string>
+    <string name="search_suggestions">Къыдырув теклифлери</string>
+    <string name="search_suggestions_description">Адрес сатырыны къуллангъанда теклиф эт</string>
+    <string name="open_tabs">Ачыкъ секмелер</string>
+    <string name="fill_in_text">Метинни толдур</string>
+    <string name="default_location">Стандарт ер</string>
+    <string name="choose_folder">Папка сайланъыз…</string>
+    <string name="permission_denied">Изин берильмеди</string>
+    <string name="reselect_download_location">Индирме папкасына иришим изни кери алынды. Индирме папкасыны текрар сайланъыз.</string>
+    <string name="target_language">Терджиме тили</string>
+    <string name="saucenao">SauceNAO</string>
+    <string name="iqdb">IQDB</string>
+    <string name="iqdb_3d">3D IQDB</string>
+    <string name="whatanime">WhatAnime</string>
+    <string name="ascii2d">Ascii2D</string>
+    <string name="scripts_for_site">%1$s ичюн скриптлер</string>
+    <string name="disabled">Къапалы</string>
+    <string name="enabled">Ачыкъ</string>
+    <string name="view_in_settings">Сазламаларда косьтер</string>
+    <string name="reset">Ильк алына къайтар</string>
+    <string name="reset_site_conf">%1$s сайтынынъ сазламалары ильк алына къайтарыладжакъ.</string>
+    <string name="ignore_ssl_warnings">SSL сертификаты тенбилерине дикъкъат этме</string>
+    <string name="ignore_ssl_warnings_description">Дикъкъат! SSL сертификаты тенбилерине дикъкъат этмесенъиз, сайтнен багъланты эмниетсиз ола биле.</string>
+    <string name="risks_of_ignoring_ssl_warnings">SSL сертификатлары сайтнынъ кимлигини тешкермек ве багълантыны шифрелемек ичюн къулланыла. Бу, мектюпни бир зарфкъа къойып ёлламагъа бенъзей. Зарфны тек сиз ве сайт ачып, мектюпни окъуй билесиз.\n\nСсл тенбилерине дикъкъат этмесенъиз, сайтнен багъланты эмниетсиз ола биле ве йиберильген малюматынъыз чалына биле. Бу, мектюпни йыртыкъ зарфта ёлламагъа бенъзей. Сертификатны сахтелештирген адам зарфны ачып окъуй биле.</string>
+    <string name="ignore_ssl_warnings_confirmation">Багълантынынъ эмниетсиз ола биледжегини билем</string>
+    <string name="close_all_tabs">Бутюн секмелерни къапат</string>
+    <string name="close_other_tabs">Башкъа секмелерни къапат</string>
+    <string name="close_tabs_to_the_bottom">Ашагъыдаки секмелерни къапат</string>
+    <string name="close_tabs_to_the_top">Юкъарыдаки секмелерни къапат</string>
+    <string name="close_tabs_to_the_left">Солдаки секмелерни къапат</string>
+    <string name="close_tabs_to_the_right">Сагъдаки секмелерни къапат</string>
+    <string name="permission_request">%1$s шуны къулланмакъ истей</string>
+    <string name="list_item_dash">- %1$s</string>
+    <string name="add_site_exception">Сайт ичюн истисна къош</string>
+    <string name="blocked">Блокланды</string>
+    <string name="allowed">Изин берильди</string>
+    <string name="exception">Истисна</string>
+    <string name="block">Блокла</string>
+    <string name="allow">Изин бер</string>
+    <string name="all_sites">Бутюн сайтлар</string>
+    <string name="category_basics">Эсас сазламалар</string>
+    <string name="category_permissions">Изинлер</string>
+    <string name="agent_add_site_exception">Айры бир сайт ичюн User-Agent бельгиле.</string>
+    <string name="images">Ресимлер</string>
+    <string name="images_allowed_description">Сайтларгъа ресимлерни юклемеге изин бер</string>
+    <string name="images_allowed_via_wifi_description">Сайтларгъа ресимлерни тек Wi-Fi вастасынен юклемеге изин бер</string>
+    <string name="images_allowed_via_wifi_description_short">Тек Wi-Fi вастасынен изин берильди</string>
+    <string name="images_add_site_exception_allow">Айры бир сайтта ресимлерни косьтер.</string>
+    <string name="images_add_site_exception_block">Айры бир сайтта ресимлерни блокла.</string>
+    <string name="javascript">JavaScript</string>
+    <string name="javascript_allowed_description">Сайтларгъа JavaScript чалыштырмагъа изин бер</string>
+    <string name="javascript_add_site_exception_allow">Айры бир сайтта JavaScript чалыштырмагъа изин бер.</string>
+    <string name="javascript_add_site_exception_block">Айры бир сайтта JavaScript чалыштырылмасыны блокла.</string>
+    <string name="cookies">Cookie файллары</string>
+    <string name="cookies_allowed_description">Сайтларгъа cookie малюматыны сакъламагъа ве окъумагъа изин бер</string>
+    <string name="cookies_allowed_except_third_party_description_short">Учюнджи тарафлардан гъайры эписине изин берильди</string>
+    <string name="popups">Ачылгъан пенджерелер</string>
+    <string name="popups_ask_first_description">Сайтларгъа ачылгъан пенджерелерни косьтермеге изин бермезден эввель сора</string>
+    <string name="clipboard">Алыш-вериш буфери</string>
+    <string name="clipboard_ask_first_description">Сайтларгъа алыш-вериш буферини къулланмагъа изин бермезден эввель сора</string>
+    <string name="clipboard_allowed_description">Сайтларгъа алыш-вериш буферини къулланмагъа изин бер</string>
+    <string name="clipboard_blocked_description">Сайтларнынъ алыш-вериш буферини къулланмасыны блокла</string>
+    <string name="clipboard_add_site_exception_allow">Айры бир сайткъа алыш-вериш буферини къулланмагъа изин бер.</string>
+    <string name="clipboard_add_site_exception_block">Айры бир сайтнынъ алыш-вериш буферини къулланмасыны блокла.</string>
+    <string name="location1">Ерлешюв ери</string>
+    <string name="location_ask_first_description">Сайтларгъа ерлешюв еринъизни бильмеге изин бермезден эввель сора</string>
+    <string name="camera">Камера</string>
+    <string name="camera_ask_first_description">Сайтларгъа камераны къулланмагъа изин бермезден эввель сора</string>
+    <string name="microphone">Микрофон</string>
+    <string name="microphone_ask_first_description">Сайтларгъа микрофонны къулланмагъа изин бермезден эввель сора</string>
+    <string name="on">Ачыкъ</string>
+    <string name="off">Къапалы</string>
+    <string name="default_description">%1$s (стандарт)</string>
+    <string name="grant">Изин бер</string>
+    <string name="skins">Корюниш мевзулары</string>
+    <string name="load_skin">Мевзуны юкле</string>
+    <string name="load_skin_failed">Мевзу юкленемеди</string>
+    <string name="skin_changed">Мевзу денъишти</string>
+    <string name="skin_icons">Мевзу ишаретчиклери</string>
+    <string name="skin_icon_ui">Интерфейс ишаретчиклери</string>
+    <string name="skin_icon_menu">Меню ишаретчиклери</string>
+    <string name="import_script_from_url">URL адресинден скрипт импорт эт</string>
+    <string name="import_script_from_file">Файлдан скрипт импорт эт</string>
+    <string name="script_invalid">Скрипт кечерсиз</string>
+    <string name="open_app">Программаны ач</string>
+    <string name="open_app_ask_first_description">Сайтларгъа программанъызны ачмагъа изин бермезден эввель сора</string>
+    <string name="open_app_allowed_description">Сайтларгъа программанъызны ачмагъа изин бер</string>
+    <string name="open_app_blocked_description">Сайтларнынъ программанъызны ачмасыны блокла</string>
+    <string name="open_app_add_site_exception_allow">Айры бир сайткъа программанъызны ачмагъа изин бер.</string>
+    <string name="open_app_add_site_exception_block">Айры бир сайтнынъ программанъызны ачмасыны блокла.</string>
+    <string name="update_interval">Янъылав аралыгъы</string>
+    <string name="never">Ич бир вакъыт</string>
+    <string name="every_day">Эр кунь</string>
+    <string name="every_3_days">Эр 3 куньде</string>
+    <string name="every_week">Эр афта</string>
+    <string name="every_15_days">Эр 15 куньде</string>
+    <string name="adblock_add_site_exception_on">Айры бир сайтта реклама блоклавны ач.</string>
+    <string name="adblock_add_site_exception_off">Айры бир сайтта реклама блоклавны къапат.</string>
+    <string name="sync">Синхронлаштыр</string>
+    <string name="sync_webdav">WebDAV</string>
+    <string name="sync_webdav_user">%1$s (WebDAV)</string>
+    <string name="webdav_configuration">WebDAV сазламалары</string>
+    <string name="webdav_digest_access_authentication">Digest вастасынен кимлик тешкериле</string>
+    <string name="no_configuration">Сазланмагъан</string>
+    <string name="has_never_been_synced">Ич бир кере синхронлаштырылмагъан</string>
+    <string name="synced_">Синхронлаштырылды: %1$s</string>
+    <string name="auto_sync">Автоматик синхронлаштырув</string>
+    <string name="sync_data">Малюматны синхронлаштыр</string>
+    <string name="delimiter">, </string>
+    <string name="sync_completed">Синхронлаштырув битти</string>
+    <string name="sync_partial_failure">Малюматнынъ бир къысмы синхронлаштырыламады</string>
+    <string name="sync_type_separator">", "</string>
+    <string name="sync_type_error">%1$s: %2$s</string>
+    <string name="sync_failed">Синхронлаштырмакъ мумкюн олмады</string>
+    <string name="webdav_error_request">WebDAV талабы ерине кетирильмеди.</string>
+    <string name="webdav_error_sync">WebDAV синхронлаштырмасы мувафакъиетсиз олды. Сонъра текрар денъенъиз.</string>
+    <string name="webdav_error_with_details">%1$s (%2$s)</string>
+    <string name="webdav_trust_self_signed">Озю имзалагъан сертификатларгъа ишан (телюкели)</string>
+    <string name="webdav_error_host">WebDAV серверининъ адреси тапылмады. Адресни ве агъ багълантынъызны тешкеринъиз.</string>
+    <string name="webdav_error_connection">WebDAV серверине багъланмакъ мумкюн олмады. Сервернинъ адресини ве портуны тешкеринъиз.</string>
+    <string name="webdav_error_route">WebDAV серверине иришмек мумкюн дегиль. Агъ багълантынъызны тешкеринъиз.</string>
+    <string name="webdav_error_timeout">WebDAV талабы ичюн айырылгъан вакъыт битти. Сонъра текрар денъенъиз.</string>
+    <string name="webdav_error_socket">WebDAV багълантысы къуруламады. Агъ багълантынъызны тешкерип текрар денъенъиз.</string>
+    <string name="webdav_error_eof">WebDAV багълантысы бекленильмеден кесильди. Сонъра текрар денъенъиз.</string>
+    <string name="webdav_error_certificate">WebDAV серверининъ сертификаты тешкерилемеди. Сервернинъ адресини ве сертификатыны тешкеринъиз.</string>
+    <string name="webdav_error_tls">WebDAV серверине эмниетли багъланты къуруламады. Агъ багълантынъызны ве сервернинъ TLS сазламаларыны тешкеринъиз.</string>
+    <string name="webdav_error_401">WebDAV кимлик тешкерюви мувафакъиетсиз олды. Къулланыджы адынъызны ве паролинъизни тешкеринъиз.</string>
+    <string name="webdav_error_403">WebDAV ичюн иришим изни берильмеди. Папка изинлерини тешкеринъиз.</string>
+    <string name="webdav_error_404">WebDAV ресурсы тапылмады. Сервер адресини ве ёлуны тешкеринъиз.</string>
+    <string name="webdav_error_405">Сервер бу WebDAV амелине изин бермей. Сервер адресини тешкеринъиз.</string>
+    <string name="webdav_error_407">Прокси сервери кимлик тешкерювини талап эте.</string>
+    <string name="webdav_error_413">Файл WebDAV юклев сынъырындан буюк.</string>
+    <string name="webdav_bookmark_locked">Булуттаки саифе ишаретлери килитленген. 15 дакъкъадан сонъ текрар денъенъиз.</string>
+    <string name="webdav_bookmark_lock_unknown_age">Сервер bookmarks.html.lock файлынынъ догъру денъиштирилюв вакъытыны бильдирмеди. Бу файлны тек бир джихаз да саифе ишаретлерини синхронлаштырмагъанына эмин олгъандан сонъ силинъиз.</string>
+    <string name="webdav_error_423">WebDAV ресурсы килитленген. Сонъра текрар денъенъиз.</string>
+    <string name="webdav_error_429">Пек чокъ WebDAV талабы йиберильди. Сонъра текрар денъенъиз.</string>
+    <string name="webdav_error_503">WebDAV хызмети мувакъкъат оларакъ чалышмай. Сонъра текрар денъенъиз.</string>
+    <string name="webdav_error_507">WebDAV серверинде етерли бош ер ёкъ.</string>
+    <string name="password_unchanged">Пароль (денъишмеди)</string>
+    <string name="enable_video_player_gestures">Видео ойнатыджысында ишаретлерни ач</string>
+    <string name="enable_video_player_gestures_description">Там экранда видео ойнаткъанда, мумкюн олса, пармакъны тайдырып видеонынъ ерини, экран ярыкълыгъыны ве сесни сазламагъа изин бер</string>
+    <string name="external_video_player">Тыш видео ойнатыджысы</string>
+    <string name="external_video_player_description">Видеоны ойнатмакъ ичюн тыш ойнатыджы сайлагъанда шуны къуллан</string>
+    <string name="player_system_sharing">Системанынъ пайлашув функциясы</string>
+    <string name="request_to_download_full_script">Скрипт там дегиль ве чалышмай. Там скриптни индирмек истейсинъизми?</string>
+    <string name="data_app_cache">Программа кеши</string>
+    <string name="sync_manually">Эльнен синхронлаштыр</string>
+    <string name="migration_guide">Кочюв ёлкёстергичи</string>
+    <string name="cloud_migration_notice">Via Cloud 2027 сенеси январнынъ 31-инде къапатыладжакъ.\n\nСуний зекя ярдымынен япылгъан кибер уджюмлер сыкълашкъаны сайын хызметни девам эттирмек къыйынлаша. Меселени этрафлыджа тюшюнгенден сонъ хызметни къапатмакъ акъкъында къыйын бир къарар алдыкъ. Малюматынъызны къорчаламакъ ичюн буны месулиетли бир адым деп билемиз. Бу къарар Via функцияларыны яхшылаштырмагъа ве программаны къулланувны къолайлаштырмагъа даа чокъ дикъкъат айырмагъа имкян береджек.\n\nДжихазларынъыз арасында даа къарарлы ве ишанчлы синхронлаштырув ичюн WebDAV хызметине кече билесиз. О, автоматик синхронлаштырувны дестеклей ве даа чокъ чешит малюматны синхронлаштырмагъа имкян бере.\n\nVia браузерине даима дестек олгъанынъыз ичюн сагъ олунъыз. Малюматынъызны джоймамакъ ичюн ашагъыдан серверинъизни сайлап, хызмет къапатылмаздан эввель саифе ишаретлеринъизни индиринъиз:</string>
+    <string name="sync_push_description">Сервердеки малюмат ерине джихаздаки малюматны яз</string>
+    <string name="sync_push_confirm">Сервердеки малюмат силинип, ерине джихаздаки малюмат язылсынмы?</string>
+    <string name="sync_pull_description">Джихаздаки малюмат ерине сервердеки малюматны яз</string>
+    <string name="bookmark_conflict_title">Саифе ишаретлеринде уюшмамазлыкъ</string>
+    <string name="bookmark_conflict">Малюмат версиясыны сайланъыз. Булуттаки сонъки янъылав: %1$s.</string>
+    <string name="unknown">Билинмеген</string>
+    <string name="bookmark_conflict_changed">Уюшмамазлыкъ тапылгъандан сонъ саифе ишаретлери денъишти. Сонъки денъишикликлерни корьмек ичюн текрар синхронлаштырынъыз.</string>
+    <string name="bookmark_use_cloud">Булут</string>
+    <string name="bookmark_use_local">Ерли</string>
+    <string name="bookmarks_updated">Саифе ишаретлери янъыланды</string>
+    <string name="sync_pull_confirm">Джихаздаки малюмат силинип, ерине сервердеки малюмат язылсынмы?</string>
+    <string name="mark_as_ad_expand">Кенишлет</string>
+    <string name="mark_as_ad_shrink">Кичильт</string>
+    <string name="mark_as_ad_move_view">Корюнишни ташы</string>
+    <string name="page_redirection">Саифени башкъа адреске ёллав</string>
+    <string name="page_redirection_allowed_description">Саифени эр анги URL адресине ёлламагъа изин бер</string>
+    <string name="page_redirection_ask_first_description">Саифени башкъа менбалы URL адресине ёлламаздан эввель сора</string>
+    <string name="page_redirection_ask_first_description_short">Башкъа менбагъа ёлламаздан эввель сора</string>
+    <string name="page_redirection_add_site_exception_allow">Айры бир сайтта саифени эр анги URL адресине ёлламагъа изин бер.</string>
+    <string name="page_redirection_add_site_exception_ask_first">Айры бир сайтта башкъа менбагъа ёлламаздан эввель сора.</string>
+    <string name="allow_page_redirection_to_msg">Саифени %1$s адресине ёлламагъа изин берильсинми?</string>
+    <string name="allow_page_redirection_msg">Саифени башкъа адреске ёлламагъа изин берильсинми?</string>
+    <string name="sort">Сырала</string>
+    <string name="new_folder">Янъы папка</string>
+    <string name="page_up">Бир саифе юкъары</string>
+    <string name="page_down">Бир саифе ашагъы</string>
+    <string name="select_action">Амельни сайла</string>
+    <string name="tab_actions">Секме амеллери</string>
+    <string name="feature_actions">Функция амеллери</string>
+    <string name="address_bar_actions">Адрес сатыры амеллери</string>
+    <string name="webpage_actions">Веб-саифе амеллери</string>
+    <string name="confirm_close_all_tabs">Бутюн секмелерни къапатмакъ истегенинъизге эминсинъизми?</string>
+    <string name="search_in_via">Via ичинде къыдыр</string>
+    <string name="following_filters_invalid">Шу сюзгючлернинъ форматы янълыш:</string>
+    <string name="customize_menu">Менюни сазла</string>
+    <string name="hold_and_drag_to_rearrange_items">Тертипни денъиштирмек ичюн элементни басып тутынъыз ве чекип ташынъыз</string>
+    <string name="hold_and_drag_or_tap_to_add_item">Элемент къошмакъ ичюн оны басып тутып ташынъыз я да усьтюне токъунынъыз</string>
+    <string name="enable_tab_bar">Секмелер панелини ач</string>
+    <string name="enable_scripts">Скриптлерни ач</string>
+    <string name="scripts_enabled">Скриптлер ачыкъ</string>
+    <string name="print_or_pdf">Бастыр / PDF</string>
+    <string name="site_info">Сайт акъкъында малюмат</string>
+    <string name="is_on">%s ачыкъ</string>
+    <string name="is_off">%s къапалы</string>
+    <string name="is_required">%1$s кирсетинъиз</string>
+    <string name="close_tab_description">Къапат: %s</string>
+    <string name="choose_toolbar_mode_to_enable_tab_bar">Секмелер панелини ачмакъ ичюн алетлер панелининъ башкъа корюнишини сайланъыз</string>
+    <string name="import_data_failed_file_too_large">Файл пек буюк, импорт этмек мумкюн дегиль</string>
+    <string name="remember_my_choice">Сайлавымны хатырла</string>
+    <string name="microphone_add_site_exception_allow">Айры бир сайткъа микрофонны къулланмагъа изин бер.</string>
+    <string name="microphone_add_site_exception_block">Айры бир сайтнынъ микрофонны къулланмасыны блокла.</string>
+    <string name="camera_add_site_exception_allow">Айры бир сайткъа камераны къулланмагъа изин бер.</string>
+    <string name="camera_add_site_exception_block">Айры бир сайтнынъ камераны къулланмасыны блокла.</string>
+    <string name="tabs">Секмелер</string>
+    <string name="show_toast_to_undo_closing_tab">Секмени къапатувны кери алмакъ ичюн къыскъа бильдириш косьтер</string>
+    <string name="show_toast_to_undo_closing_tab_description">Гизли режимде бильдириш косьтерильмейджек</string>
+    <string name="open_all">Эписини ач</string>
+    <string name="expand_web_content_automatically">Саифенинъ мундериджесини автоматик ач</string>
+    <string name="expand_web_content_automatically_description">Саифе ачылгъанда гизленген мундериджени автоматик ач</string>
+    <string name="read_aloud">Сесли окъу</string>
+    <string name="read_aloud_started">Сесли окъумагъа башла</string>
+    <string name="cannot_read_this_page_aloud">Бу саифени сесли окъумакъ мумкюн дегиль</string>
+    <string name="tts_failed_to_initialize">Сес синтези системасы (TTS) башлатыламады</string>
+    <string name="fastforward">Илери сар</string>
+    <string name="rewind">Кери сар</string>
+    <string name="add_to_home_screen">Баш экрангъа къош</string>
+    <string name="certificate_detail_fingerprints"><![CDATA[
+        <b>SHA-256 пармакъ излери</b><br />
+        <b>Сертификат</b><br />
+        %1$s
+        <br /><b>Ачыкъ анахтар</b><br />
+        %2$s
+        <br />
+    ]]></string>
+    <string name="show_reader">Окъув режимини косьтер</string>
+    <string name="hide_reader">Окъув режимини гизле</string>
+    <string name="reader_is_shown">Окъув режими косьтериле</string>
+    <string name="reader_is_hidden">Окъув режими гизленди</string>
+    <string name="custom_reader_css">Окъув режими ичюн озь CSS кодунъыз</string>
+    <string name="reader_mode">Окъув режими</string>
+    <string name="the_page_has_not_fully_loaded">Саифе даа там юкленмеди</string>
+    <string name="more_options">Къошма имкянлар</string>
+    <string name="link_too_long_to_generate_qr_code">Багъланты QR коду яратмакъ ичюн пек узун</string>
+    <string name="view_scripts">Скриптлерни косьтер</string>
+    <string name="exit_message_if_incognito_mode_is_on">Бутюн ачыкъ секмелер силинеджек ве оларны кери кетирмек мумкюн олмайджакъ. Программадан чыкъмакъ истейсинъизми?</string>
+    <string name="dont_remind_me_again">Бир даа хатырлатма</string>
+    <string name="cannot_work_javascript_is_blocked">Бу функция тек JavaScript ичюн изин берильгенде чалыша.</string>
+    <string name="cannot_work_on_this_site">Бу сайтта чалышмай.</string>
+    <string name="one_filter_per_line">Эр сатырда бир сюзгюч.</string>
+    <string name="confirm_save_changes">Денъишикликлер сакъланмады. Сакълансынмы?</string>
+    <string name="operation_opensettings">Сазламаларны ач</string>
+    <string name="file_download_completed">%1$s индирильди</string>
+    <string name="file_download_failed">%1$s индирилемеди</string>
+    <string name="require_confirmation_to_enable_reader_mode">Окъув режимини косьтермек ичюн тасдыкъ исте</string>
+    <string name="require_confirmation_to_enable_reader_mode_description_enabled">Адрес сатырындаки окъув режими ишаретчигине баскъанда эввель менюни косьтер</string>
+    <string name="require_confirmation_to_enable_reader_mode_description_disabled">Адрес сатырындаки окъув режими ишаретчигине баскъанда окъув режимини косьтер</string>
+    <string name="appearance">Корюниш</string>
+    <string name="open_app_failed">Багълантыны ачмакъ ичюн уйгъун программа тапылмады</string>
+    <string name="stop_reading_aloud">Сесли окъувны токътат</string>
+    <string name="read_aloud_panel">Сесли окъув панели</string>
+    <string name="duplicate_tab">Секменинъ копиясыны ярат</string>
+    <string name="clear_search_history">Къыдырув кечмишини темизле</string>
+    <string name="confirm_clear_search_history">Къыдырув кечмишини темизлемек истегенинъизге эминсинъизми?</string>
+    <string name="open">Ач</string>
+    <string name="mark_as_ad_guide">Рекламаны бельгилемек ичюн усьтюне басынъыз</string>
+    <string name="log_out_webdav">Эсаптан чыкъ</string>
+    <string name="run_at">Чалыштырув вакъыты</string>
+    <string name="matches">Уйгъунлыкълар</string>
+    <string name="match">Уйгъунлыкъ</string>
+    <string name="add_match">Уйгъунлыкъ къош</string>
+    <string name="excludes">Истисналар</string>
+    <string name="exclude">Истисна эт</string>
+    <string name="add_exclusion">Истисна къош</string>
+    <string name="edit_source_code">Менба кодуны денъиштир</string>
+    <string name="confirm_reset_script">Бу скриптни ильк алына къайтармакъ истегенинъизге эминсинъизми?</string>
+    <string name="exclude_domain">%1$s истисна эт</string>
+    <string name="exclude_domain_from_script">%1$s скрипти %2$s сайтында чалышмайджакъ.</string>
+    <string name="search_history">Къыдырув кечмиши</string>
+    <string name="metaso">Metaso</string>
+    <string name="search_settings">Къыдырув сазламалары</string>
+    <string name="search_engines">Къыдырув системалары</string>
+    <string name="search_toolbar">Къыдырув алетлери панели</string>
+    <string name="enable_search_toobar">Къыдырув алетлери панелини ач</string>
+    <string name="invalid_url">Янълыш URL</string>
+    <string name="grant_camera_permission_hint">Кодны тарамакъ ичюн камерагъа изин беринъиз.\nБунынъ ичюн экрангъа токъунынъыз</string>
+    <string name="location_add_site_exception_allow">Айры бир сайткъа ерлешюв еринъизни бильмеге изин бер.</string>
+    <string name="location_add_site_exception_block">Айры бир сайтнынъ ерлешюв еринъизни бильмесини блокла.</string>
+    <string name="site_request_location_permission">%1$s ерлешюв еринъизни бильмек истей.</string>
+    <string name="site_is_using_your_location">%1$s ерлешюв еринъизни къуллана</string>
+    <string name="text_size_site_exception_add">Айры бир сайт ичюн метин ольчюсини бельгиле.</string>
+    <string name="only_take_effect_for_current_site">Тек бу сайтта къуллан</string>
+    <string name="disable_webrtc">WebRTC функциясыны къапат</string>
+    <string name="lock">Килитле</string>
+    <string name="unlock">Килитни ач</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="one">Сайлангъан %1$d элемент силинеджек.</item>
+        <item quantity="other">Сайлангъан %1$d элемент силинеджек.</item>
+    </plurals>
+    <string name="pip">Ресим ичинде ресим</string>
+    <string name="game_mode">Оюн режими</string>
+    <string name="game_mode_on">Оюн режими ачыкъ. Чыкъмакъ ичюн кери къайтув тушуна эки кере басынъыз</string>
+    <string name="game_mode_exit">Оюн режиминден чыкъмакъ ичюн бир кере даа басынъыз</string>
+    <string name="show_details">Тафсилятны косьтер</string>
+    <string name="hide_details">Тафсилятны гизле</string>
+    <plurals name="items">
+        <item quantity="zero">0 элемент</item>
+        <item quantity="one">1 элемент</item>
+        <item quantity="other">%d элемент</item>
+    </plurals>
+    <string name="no_images">Ресимлер ёкъ</string>
+    <string name="update_started">Янъылав башлана…</string>
+    <string name="update_scripts_completed">Скриптлер янъыланды.</string>
+    <string name="request_item_update">%1$s янъылансынмы?</string>
+    <string name="requires">Керекли файллар</string>
+    <string name="resources">Ресурслар</string>
+    <string name="name">Ады</string>
+    <string name="version">Версия</string>
+    <string name="download_url">Индирме адреси</string>
+    <string name="homepage_url">Баш саифе адреси</string>
+    <string name="support_url">Ярдым саифесининъ адреси</string>
+    <string name="link_url">URL</string>
+    <string name="file_path">Файл ёлу</string>
+    <string name="updated">Янъыланды</string>
+    <string name="created">Яратылды</string>
+    <string name="item_size">Буюклиги</string>
+    <string name="confirm_download_missing_resource">Ресурс ёкъ, онынъ ичюн скрипт догъру чалышмай биле. Ресурс индирильсинми?</string>
+    <string name="script_info">Скрипт акъкъында малюмат</string>
+    <string name="resource_info">Ресурс акъкъында малюмат</string>
+    <string name="quick_back_add_site_exception_on">Айры бир сайтта янъыдан юклемеден кери къайтувны ач.</string>
+    <string name="quick_back_add_site_exception_off">Айры бир сайтта янъыдан юклемеден кери къайтувны къапат.</string>
+    <string name="desktop_mode_add_site_exception_on">Айры бир сайтта компьютер режимини ач.</string>
+    <string name="desktop_mode_add_site_exception_off">Айры бир сайтта компьютер режимини къапат.</string>
+    <string name="no_camera">Камера ёкъ</string>
+    <string name="two_row_toolbar">Эки сатырлы алетлер панели</string>
+    <string name="experimental">Теджрибе</string>
+    <string name="toolbar_settings">Алетлер панелининъ сазламалары</string>
+    <string name="toolbar">Алетлер панели</string>
+    <string name="user_agent_in_desktop_mode">Компьютер режиминде User-Agent</string>
+    <string name="operation_opendownloads">Индирмелерни ач</string>
+    <string name="closed_tabs">Къапатылгъан секмелер</string>
+    <string name="closed_tab">Къапатылды: %1$s</string>
+    <plurals name="tabs_closed">
+        <item quantity="zero">0 секме къапатылды</item>
+        <item quantity="one">1 секме къапатылды</item>
+        <item quantity="other">%d секме къапатылды</item>
+    </plurals>
+    <string name="find">Тап</string>
+    <string name="google_lens">Google Lens</string>
+    <string name="ai">Суний зекя</string>
+    <string name="threads">Субетлер</string>
+    <string name="new_thread">Янъы субет</string>
+    <string name="assistant">Ярдымджы</string>
+    <string name="send">Йибер</string>
+    <string name="stop">Токътат</string>
+    <string name="ai_settings">Суний зекя сазламалары</string>
+    <string name="ai_service_provider">Суний зекя хызметини берген ширкет</string>
+    <string name="api_key">API анахтары</string>
+    <string name="model_id">Модель кимлиги</string>
+    <string name="message">Хабер</string>
+    <string name="markdown">Markdown</string>
+    <string name="plain_text">Адий метин</string>
+    <string name="operation_ai_pannel">Суний зекя панелини ач</string>
+    <string name="clear_messages">Хаберлерни темизле</string>
+    <string name="confirm_to_clear">Темизлевни тасдыкъла</string>
+    <string name="no_messages">Хаберлер ёкъ</string>
+    <string name="select_model">Модель сайла</string>
+    <string name="add_model">Модель къош</string>
+    <string name="ai_prompt">Суний зекя ичюн талимат</string>
+    <string name="system_prompt">Система талиматы</string>
+    <string name="message_template">Хабер шаблоны</string>
+    <string name="available_variables">Къулланыла бильген денъишиджилер</string>
+    <string name="var_webpage_url_description">Веб-саифенинъ URL адреси.</string>
+    <string name="var_webpage_title_description">Веб-саифенинъ серлевасы.</string>
+    <string name="var_webpage_content_description">Веб-саифенинъ адий метни.</string>
+    <string name="var_input_description">Кирсетюв мейданындаки метин.</string>
+    <string name="var_time_description">Шимдики вакъыт yyyy-MM-dd HH:mm:ss EEEE (ZZZZ).</string>
+    <string name="content">Мундеридже</string>
+    <string name="casual_chat">Сербест субет</string>
+    <string name="copy_all">Эписини копияла</string>
+    <string name="error_no_ai_service_provider">Суний зекя хызмети сайланмады</string>
+    <string name="error_no_completion">Джевап ёкъ</string>
+    <string name="error_http">HTTP хатасы: %1$d\n\n%2$s</string>
+    <string name="error_unknown">Билинмеген хата: %1$s</string>
+    <string name="validate">Тешкер</string>
+    <string name="validation_succeeded">Тешкерюв мувафакъиетнен битти</string>
+    <string name="validate_failed">Тешкерюв мувафакъиетсиз олды</string>
+    <string name="open_key_management_page">API анахтарларыны яратма ве идаре этме саифесини ач</string>
+    <string name="permission_microphone_description">Сайтларда сеснен метин кирсетмек я да сес язмакъ ичюн къулланыла</string>
+    <string name="permission_camera_description">Сайтларда фото я да видео чекмек ичюн къулланыла</string>
+    <string name="permission_summary">%1$s: %2$s</string>
+    <string name="add_favorite">Сайлангъанларгъа къош</string>
+    <string name="favorite_added">Сайлангъанларгъа къошулды</string>
+    <string name="error_ai_service_provider_invalid">Суний зекя хызметининъ сазламалары янълыш</string>
+    <string name="customize_context_menu">Контекст менюсини сазла</string>
+    <string name="font">Шрифт</string>
+    <string name="unable_to_add_font">Шрифт къошуламады. Хата коду: %1$d</string>
+    <string name="export_thread">Субетни экспорт эт</string>
+    <string name="hide_password">Парольни гизле</string>
+    <string name="show_password">Парольни косьтер</string>
+    <string name="password_manager">Пароллер идареджиси</string>
+    <string name="offer_to_save_passwords">Пароллерни сакъламакъны теклиф эт</string>
+    <string name="sites_that_never_save_passwords">Пароллер ич бир вакъыт сакъланмагъан сайтлар</string>
+    <string name="passwords">Пароллер</string>
+    <string name="save_password">Парольни сакъла</string>
+    <string name="confirm_save_password">%1$s сайтында пароль сакълансынмы?</string>
+    <string name="password_saved">Пароль сакъланды</string>
+    <string name="update_password">Парольни янъыла</string>
+    <string name="confirm_update_password">%1$s сайтында пароль янъылансынмы?</string>
+    <string name="password_updated">Пароль янъыланды</string>
+    <string name="note">Къайд</string>
+    <string name="password_exists">Бу пароль затен бар</string>
+    <string name="confirm_view_saved_password">%1$s сайтында бу къулланыджы адыны ве парольни сакъладынъыз. Корьмек истейсинъизми?</string>
+    <string name="view_password">Парольни косьтер</string>
+    <string name="unlock_device_to_view_password">Парольни корьмек ичюн джихазнынъ килитини ачынъыз</string>
+    <string name="fill_password">Парольни толдур</string>
+    <string name="unlock_device_to_fill_password">Парольни толдурмакъ ичюн джихазнынъ килитини ачынъыз</string>
+    <string name="verify_fingerprint">Пармакъ изинъизни тасдыкъланъыз</string>
+    <string name="import_passwords">Пароллерни импорт эт</string>
+    <string name="import_passwords_description">CSV файлындан пароллерни импорт эт</string>
+    <string name="failed_to_import_passwords">Пароллерни импорт этмек мумкюн олмады</string>
+    <string name="passwords_import">%1$d пароль импорт этильди</string>
+    <string name="export_passwords">Пароллерни экспорт эт</string>
+    <string name="export_passwords_description">Малюматынъыз башкъаларынынъ къолуна тюшмемеси ичюн пароль файлыны къулланып битирген сонъ силинъиз</string>
+    <string name="unlock_device_to_export_passwords">Пароллерни экспорт этмек ичюн джихазнынъ килитини ачынъыз</string>
+    <string name="never_for_this_site">Бу сайт ичюн ич бир вакъыт сакълама</string>
+    <string name="enter_password">Парольни кирсетинъиз</string>
+    <string name="enter_password_for_exporting_data">Гизли малюматны экспорт этесинъиз. Оны шифрелемек ичюн бир пароль кирсетинъиз. Парольни хатырынъызда тутынъыз. Оны джойсанъыз, шифреленген малюматны импорт этип оламайсынъыз.</string>
+    <string name="password_required">Пароль керек</string>
+    <string name="password_required_for_importing_data">Шифреленген малюматны импорт этесинъиз. Шифрени ачмакъ ве малюматны импорт этмек ичюн парольни кирсетинъиз. Пароль янълыш олса, тек шифреленмеген малюмат импорт этиледжек.</string>
+    <string name="copy_username">Къулланыджы адыны копияла</string>
+    <string name="copy_password">Парольни копияла</string>
+    <string name="unlock_device_to_copy_password">Парольни копияламакъ ичюн джихазнынъ килитини ачынъыз</string>
+    <string name="no_passwords">Пароллер ёкъ</string>
+    <string name="report_abuse">Шикяет эт</string>
+    <string name="reason_distracting_content">Дикъкъатны дагъыткъан шейлер пек чокъ</string>
+    <string name="reason_dangerous_website">Бу сайт телюкели</string>
+    <string name="reason_display_incorrectly">Саифе янълыш косьтериле</string>
+    <string name="remarks_optional">Изаат (меджбурий дегиль)</string>
+    <string name="report_submitted">Шикяет мувафакъиетнен йиберильди</string>
+    <string name="unknown_website">Билинмеген сайт</string>
+    <string name="install_script_failed_parse_error">Скриптни талиль этмек мумкюн олмады!</string>
+    <string name="fullscreen_0">Эр вакъыт косьтер</string>
+    <string name="open_in_via">Via ичинде ач</string>
+    <string name="oops">Ай, хата олды</string>
+    <string name="disable_custom_tabs">Custom Tabs функциясыны къапат</string>
+    <string name="disable_custom_tabs_description">Башкъа программалар Custom Tabs вастасынен багъланты ачкъанда башкъа адреске ёллагъан саифени атлап кеч</string>
+    <string name="open_option_pdf_preview">PDF файлына ог бакъув</string>
+    <string name="image_saved_to_gallery">Ресим галереягъа сакъланды</string>
+    <string name="download_image">Ресимни индир</string>
+    <string name="save_and_exit">Сакъла ве чыкъ</string>
+    <string name="playback_speed_description">Ойнатув тезлиги, %1$s кере</string>
+    <string name="accessibility_selected">Сайланды</string>
+    <string name="accessibility_not_selected">Сайланмады</string>
+    <string name="move_tab_previous">Секмени эвельге ташы</string>
+    <string name="move_tab_next">Секмени сонърагъа ташы</string>
+    <string name="key_is_set_as_value">%1$s шу шекильде бельгиленди: %2$s</string>
+    <string name="search_shortcut">Къыдырув къыскъартмасы</string>
+    <string name="search_shortcut_description">Бу системанен къыдырмакъ ичюн “къыскъартма + бошлукъ + суаль” кирсетинъиз, меселя “g Via”. Бошлукъсыз энъ чокъ 16 ишарет къулланынъыз. Къыскъартманы къапатмакъ ичюн мейданны бош къалдырынъыз.</string>
+    <string name="search_shortcut_invalid">Къыскъартма янълыш</string>
+    <string name="search_shortcut_duplicate">Бу къыскъартма затен къулланыла</string>
+    <string name="site_conf_exists">%1$s ичюн сайт сазламалары затен бар.</string>
+    <string name="disable_predictive_back_gesture">Кери къайтувны огден косьтерген ишаретни къапат</string>
+    <string name="fab_settings_title">Юзен дёгме</string>
+    <string name="fab_preview_hint">Амелини денъиштирмек ичюн ишаретчикке токъунынъыз</string>
+    <string name="operation_show_tabs_panel">Секмелер панелини косьтер</string>
+    <string name="select_text">Метинни сайла</string>
+    <string name="translate_panel_title">Веб-саифени терджиме эт</string>
+    <string name="translate_provider">Терджиме хызмети</string>
+    <string name="auto_translate_site">Бу сайтны автоматик терджиме эт</string>
+    <string name="restore_original">Аслыны кери кетир</string>
+    <string name="translation_start_failed">Терджиме башлатыламады. Текрар денъенъиз.</string>
+    <string name="translation_failed">Терджиме этильмеди. Сонъра текрар денъенъиз.</string>
+    <string name="translation_paused">Арды-сыра 5 HTTP талабы ерине кетирильмегени ичюн терджиме мувакъкъат токътатылды. Вазифелер сакъланды. Девам этмек ичюн “Терджиме эт” дёгмесине басынъыз.</string>
+    <string name="open_translation_settings">Терджиме сазламаларыны ач</string>
+    <string name="translation_settings">Терджиме сазламалары</string>
+    <string name="translation_invalid_response">Терджиме хызметинден янълыш джевап алынды</string>
+    <string name="translation_provider_test_idle">Терджиме хызметине багълантыны тешкер</string>
+    <string name="translation_provider_test_testing">Терджиме хызметине багъланты тешкериле</string>
+    <string name="translation_provider_test_success">Терджиме хызмети чалыша. Текрар тешкермек ичюн басынъыз</string>
+    <string name="translation_provider_test_error">Терджиме хызметине иришмек мумкюн дегиль. Текрар тешкермек ичюн басынъыз</string>
+    <string name="translation_loading">Шимдики мундеридже терджиме этиле</string>
+    <string name="translation_complete">Шимдики мундеридже терджиме этильди</string>
+    <string name="translation_display_mode">Косьтерюв режими</string>
+    <string name="translation_only">Тек терджиме</string>
+    <string name="translation_bilingual">Эки тильде</string>
+    <string name="expand_folder">Кенишлет: %1$s</string>
+    <string name="collapse_folder">Къыскъарт: %1$s</string>
+    <string name="search">Къыдыр</string>
+    <string name="fill_password_for_site">%1$s ичюн парольни толдур</string>
+    <string name="gestures">Ишаретлер</string>
+    <string name="video_gesture_settings">Видео ойнатыджысынынъ ишаретлери</string>
+    <string name="video_gesture_seek">Ерини денъиштирмек ичюн пармагъынъызны тайдырынъыз</string>
+    <string name="video_gesture_speed">Тезлештирмек ичюн басып турынъыз</string>
+    <string name="video_gesture_volume">Сесни сазла</string>
+    <string name="video_gesture_brightness">Ярыкълыкъны сазла</string>
+    <string name="hold_playback_speed">Юксек тезликте ойнатыла</string>
+    <string name="user_agent_for_site">User-Agent (%1$s)</string>
     <string name="ok">Яхшы</string>
-    <string name="cancel">Вазгеч</string>
+    <string name="cancel">Лягъу эт</string>
     <string name="copy">Копияла</string>
     <string name="paste">Япыштыр</string>
 </resources>
