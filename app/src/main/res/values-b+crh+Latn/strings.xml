@@ -41,7 +41,7 @@
     <string name="agent_symbian">Symbian</string>
     <string name="agent_custom">Öz ayarı</string>
     <string name="confirm_download_file">Bu faylnı indirmek isteysiñizmi?</string>
-    <string name="warning">Tenbiye</string>
+    <string name="warning">Tenbi</string>
     <string name="custom_homepage">Öz baş saifeñiz</string>
     <string name="webpage">Veb-saife</string>
     <string name="title">Serleva</string>
@@ -54,7 +54,7 @@
     <string name="find_in_page">Saifede tap</string>
     <string name="download_pending">İndirme başlana…</string>
     <string name="cannot_download">Tek http ve https adreslerinden indirmek mümkün.</string>
-    <string name="bookmarks_imported">%1$d saife işareti ital etildi</string>
+    <string name="bookmarks_imported">%1$d saife işareti import etildi</string>
     <string name="custom_url">Öz URL adresiñiz</string>
     <string name="baidu">Baidu</string>
     <string name="shenma">ShenMa</string>
@@ -79,9 +79,9 @@
     <string name="image_off">Resimlerni blokla</string>
     <string name="image_on">Resimlerni köster</string>
     <string name="file_chooser">Fayl saylav</string>
-    <string name="import_bookmarks">Saife işaretlerini ital et</string>
-    <string name="export_bookmarks_to">Saife işaretlerini şu yerge ihrac et: %1$s</string>
-    <string name="bookmark_import_failed">Saife işaretlerini fayldan ital etmek mümkün olmadı!</string>
+    <string name="import_bookmarks">Saife işaretlerini import et</string>
+    <string name="export_bookmarks_to">Saife işaretlerini şu yerge eksport et: %1$s</string>
+    <string name="bookmark_import_failed">Saife işaretlerini fayldan import etmek mümkün olmadı!</string>
     <string name="bookmark_added_successfully">Saife işareti qoşuldı</string>
     <string name="press_again_to_exit">Çıqmaq içün bir kere daa basıñız</string>
     <string name="notice">Haber</string>
@@ -90,7 +90,7 @@
     <string name="volume">Saifeni ses tuşlarınen taydır</string>
     <string name="msg_intent">Saytqa uyğulamañıznı açmağa izin berilsinmi?</string>
     <string name="setting_default">Esas brauzer olaraq belgile</string>
-    <string name="clear_defaults">Ög belgilemelerni temizleñiz</string>
+    <string name="clear_defaults">Standart sazlamalarnı temizleñiz</string>
     <string name="copy_url_successful">Bağlantı kopiyalandı</string>
     <string name="copy_text_successful">Metin kopiyalandı</string>
     <string name="copy_image_successful">Resim kopiyalandı</string>
@@ -98,7 +98,7 @@
     <string name="incognito_off">Gizli rejim qapatıldı</string>
     <string name="operation_none">Yoq</string>
     <string name="operation_reload">Yañıdan yükle</string>
-    <string name="operation_top">Yukarığa keç</string>
+    <string name="operation_top">Yuqarığa keç</string>
     <string name="operation_bottom">Aşağığa keç</string>
     <string name="operation_input">URL kirset</string>
     <string name="operation_openbookmark">Saife işaretini aç</string>
@@ -115,7 +115,7 @@
     <string name="settings_about">Programma aqqında</string>
     <string name="url_box">Adres satırınıñ mündericesi</string>
     <string name="url_box_domain">Domen</string>
-    <string name="desktop_site">Saytnıñ bilgisayar içün versiyası</string>
+    <string name="desktop_site">Saytnıñ kompyuter içün versiyası</string>
     <string name="mobile_site">Saytnıñ mobil versiyası</string>
     <string name="view_source">Saifeniñ kodunı köster</string>
     <string name="translate">Tercime et</string>
@@ -144,7 +144,7 @@
     <string name="data_cookies">Cookie faylları (esapqa kirüv vaziyeti)</string>
     <string name="data_cleared">Malümat temizlendi</string>
     <string name="settings_skin">Körünişni sazla</string>
-    <string name="default_set">Ög belgileme</string>
+    <string name="default_set">Standart</string>
     <string name="picture">Resim</string>
     <string name="text">Metin</string>
     <string name="html_code">HTML kodu</string>
@@ -189,8 +189,8 @@
     <string name="exit_fullscreen">Tam ekrandan çıq</string>
     <string name="settings_general">Umumiy</string>
     <string name="no_bookmark">Saife işaretleri yoq</string>
-    <string name="import_or_export_bookmarks">Saife işaretlerini ital ve ihrac et</string>
-    <string name="export_bookmarks">Saife işaretlerini ihrac et</string>
+    <string name="import_or_export_bookmarks">Saife işaretlerini import ve eksport et</string>
+    <string name="export_bookmarks">Saife işaretlerini eksport et</string>
     <string name="back_forward_gesture">Keri ve ileri keçüv işareti</string>
     <string name="toolbar_settings_hint">Uzun basış amelini saylamaq içün toqunıñız, onı körmek içün basıp turıñız. Taydıruv amelini saylamaq içün parmağıñıznı taydırıñız.</string>
     <string name="modify">Deñiştir</string>
@@ -218,10 +218,867 @@
     <string name="edit_favorite">Saylanğan elementni deñiştir</string>
     <string name="custom_css_special">Öz CSS koduñız</string>
     <string name="force_enable_zoom">Mecburiy büyütüvge izin ber</string>
-    <string name="import_data">Malümatnı ital et</string>
-    <string name="import_data_failed">Malümatnı ital etmek mümkün olmadı!</string>
+    <string name="import_data">Malümatnı import et</string>
+    <string name="import_data_failed">Malümatnı import etmek mümkün olmadı!</string>
+    <string name="import_data_succeeded">Malümat muvafaqiyetnen import etildi!</string>
+    <string name="import_data_encrypted_skipped_wrong_password">Parol yañlış. Şifrelengen malümat import etilmedi.</string>
+    <string name="export_data">Malümatnı eksport et</string>
+    <string name="export_data_to">Malümatnı şu yerge eksport et: %1$s</string>
+    <string name="always_restore">Er vaqıt keri ketir</string>
+    <string name="ask_first">Evvel sora</string>
+    <string name="disable_restore">Keri ketirme</string>
+    <string name="data_file">Malümat eksportı</string>
+    <string name="restore_tabs_hint_settings">Gizli rejimde sekmeler keri ketirilmez.</string>
+    <string name="web_page_debug">Veb-saifelerde hata ayıqlavnı aç</string>
+    <string name="web_page_debug_info">Telefonıñıznı kompyuterge bağlap, Chrome (PC) içinde chrome://inspect adresi vastasınen veb-saifedeki hatalarnı ayıqlay bilesiz. Evvel Qoşma aletler &gt; İşlep çıqarıcı aletleri menüsinde USB vastasınen hata ayıqlavnı açmaqnı unutmañız.</string>
+    <string name="re_download">Yañıdan indir</string>
+    <string name="copy_download_link">İndirme bağlantısını kopiyala</string>
+    <string name="download_failed">İndirmek mümkün olmadı</string>
+    <string name="view">Köster</string>
+    <string name="confirm_delete_downloading_task">İndirilgen fayl da silinecek. Eminsiñizmi?</string>
+    <string name="confirm_delete_downloaded_task">Bu indirme vazifesi silinsinmi?</string>
+    <string name="delete_downloaded_file">İndirilgen faylnen beraber</string>
+    <string name="popup_blocked">Açılğan pencere bloklandı</string>
+    <string name="allow_popup">Bir kere izin ber</string>
+    <string name="system_download_manager">Sistemanıñ indirmeler idarecisi</string>
+    <string name="play_with">Bunıñnen oynat…</string>
+    <string name="show_sniffer_btn_automatically">Resurs qıdıruv dögmesini avtomatik köster</string>
+    <string name="open_file_failed">Faylnı açmaq içün uyğun programma tapılmadı</string>
+    <string name="chinese_server">Çin serveri</string>
+    <string name="global_server">Dünya serveri</string>
+    <string name="delete_bookmark_folder">%1$s papkası ve içindeki saife işaretleri silinecek.</string>
+    <string name="new_item">Yañı</string>
+    <string name="rule_blocked">Bloklandı: %1$s\nDeñişiklikni qullanmaq içün saifeni yañılañız.</string>
+    <string name="rule_unblocked">Bloktan çıqarıldı: %1$s\nDeñişiklikni qullanmaq içün saifeni yañılañız.</string>
+    <string name="block_3rd_party_cookies">Üçünci taraflarnıñ cookie fayllarını blokla</string>
+    <string name="enable_site_conf">%1$s içün sayt sazlamalarını aç</string>
+    <string name="site_conf">Sayt sazlamaları</string>
+    <string name="ui_simple_top">Aletler paneli yuqarıda</string>
+    <string name="ui_simple_bottom">Aletler paneli aşağıda</string>
+    <string name="file_does_not_exist">Böyle bir fayl yoq</string>
+    <string name="message_from">%1$s tarafından haber</string>
+    <string name="filter_subscriptions">Süzgüç abonelikleri</string>
+    <string name="filter_subscriptions_description">Adblock Plus süzgüç cedvellerine abone ol</string>
+    <string name="filter_subscription_exists">Bu süzgüçke zaten abonesiñiz.</string>
+    <string name="custom_filters">Öz süzgüçleriñiz</string>
+    <string name="custom_filters_description">Öz süzgüçleriñiz ve belgilegen reklamalarıñız dahil</string>
+    <string name="custom_filter">Öz süzgüçiñiz</string>
+    <string name="add_filter_subscription">Süzgüç aboneligi qoş</string>
+    <string name="edit_filter_subscription">Süzgüç aboneligini deñiştir</string>
+    <string name="update_filter_subscriptions_completed">Süzgüç abonelikleri yañılandı.</string>
+    <string name="has_not_been_updated">yañılanmadı</string>
+    <string name="just_now">şimdi</string>
+    <string name="url_is_invalid">URL adresi yañlış.</string>
+    <string name="simple_guide_of_writing_rule">Via Adblock Plus süzgüçleriniñ emen episini destekley.
+        \nexample.com saytından kelgen taleplerni bloklamaq içün böyle bir süzgüç qullana bilesiz:
+        \n||example.com^ (ya da tek: example.com)
+        \n\nYıldızçıq qullanmaq mümkün, meselâ:
+        \n||example.com/js/ads_*.js
+        \n\nVeb-saife elementleri içün böyle bir süzgüç qullanıñız:
+        \nexample.com###ad
+        \n\nAyrı taleplerni bloktan çıqarmaq içün böyle bir süzgüç qullana bilesiz:
+        \n@@||example.com^</string>
+    <string name="help">Yardım</string>
+    <string name="learn_more">Etraflı malümat</string>
+    <plurals name="filters">
+        <item quantity="zero">0 süzgüç</item>
+        <item quantity="one">1 süzgüç</item>
+        <item quantity="other">%d süzgüç</item>
+    </plurals>
+    <string name="updated_">Yañılandı: %1$s</string>
+    <string name="filter_subscription_info">%1$s, %2$s</string>
+    <string name="enable_built_in_filters">Qurulğan süzgüçlerni aç</string>
+    <string name="enable_built_in_filters_description">Qurulğan süzgüçler tek keniş tarqalğan reklamalarnı bloklay</string>
+    <string name="update">Yañıla</string>
+    <string name="bookmarks_exported_successfully">Saife işaretleri muvafaqiyetnen eksport etildi</string>
+    <string name="data_exported_successfully">Malümat muvafaqiyetnen eksport etildi</string>
+    <string name="privacy_policy">Gizlilik siyaseti</string>
+    <string name="terms_of_use">Qullanuv şartları</string>
+    <string name="welcome">Hoş keldiñiz!</string>
+    <string name="agreement_short">Hızmetimizni qullanmağa başlamazdan evvel bütün şartlarnen razı olıp, olarnı qabul etmelisiñiz.</string>
+    <string name="agree_and_continue">Razım</string>
+    <string name="disagree">Razı degilim</string>
+    <string name="exit">Çıq</string>
+    <string name="select_all">Episini sayla</string>
+    <string name="open_source_licenses">Açıq menba kodu litsenziyaları</string>
+    <string name="debugging_info">Hata ayıqlav malümatı</string>
+    <string name="join_qq_group">QQ gruppasına qoşul</string>
+    <string name="join_telegram_group">Telegram gruppasına qoşul</string>
+    <string name="paste_and_go">Yapıştır ve keç</string>
+    <string name="night_filter_for_web_contents">Veb-saifeler içün gece süzgüçi</string>
+    <string name="force_dark_mode_for_web_contents">Veb-saifelerni mecburiy olaraq qarart</string>
+    <string name="force_dark_mode_for_web_contents_description">Bu funktsiya açıq olsa, saifeler mecburiy olaraq qarartılır. Bu sebepten bazı saifeler doğru çalışmay bile.</string>
+    <string name="require_javascript_enabled">Bu ayar JavaScript açıq olğanda çalışa.</string>
+    <string name="keyboard_shortcuts">Tuş birikmeleri</string>
+    <string name="export_data_description">Saife işaretlerini, sazlamalarnı, skriptlerni ve reklama süzgüçlerini eksport et</string>
+    <string name="language">Til</string>
+    <string name="restart_to_take_effect">Deñişiklik programmanı bir daa açqanda amelge keçecek. Şimdi qullanmaq içün programma yañıdan başlatılsınmı?</string>
+    <string name="more">Daa ziyade</string>
+    <string name="sort_order">Sıralav tertibi</string>
+    <string name="sort_by_oldest_first">Evvel eskileri</string>
+    <string name="sort_by_newest_first">Evvel yañıları</string>
+    <string name="sort_by_alphabetical_order">Elifbe sırasına köre</string>
+    <string name="select_folder">Papkanı sayla</string>
+    <string name="move">Taşı</string>
+    <string name="done">Azır</string>
+    <string name="root_folder">Kök papka</string>
+    <string name="delete_item">%1$s silinecek.</string>
+    <string name="clear_debug_logs">Hata ayıqlav jurnalları temizlenecek.</string>
+    <string name="password_will_be_deleted">%1$s saytında %2$s içün saqlanğan parol silinecek.</string>
+    <string name="no_username">Qullanıcı adı yoq</string>
+    <string name="item_has_been_deleted">“%1$s” silindi</string>
+    <string name="undo">Keri al</string>
+    <string name="opened_in_background">Yañı sekme arqa planda açıldı</string>
+    <string name="bookmark_added">Saife işareti qoşuldı</string>
+    <string name="confirm_allow_website_to_open_app">Saytqa %1$s açmağa izin berilsinmi?</string>
+    <string name="width">Kenişlik</string>
+    <string name="height">Yükseklik</string>
+    <string name="corner_radius">Köşe radiusı</string>
+    <string name="adaptive">Uyğunlaşqan</string>
+    <string name="favorites">Saylanğanlar</string>
+    <string name="skin_search_bar">Qıdıruv satırı</string>
+    <string name="stroke_width">Çerçive qalınlığı</string>
+    <string name="stroke_opacity">Çerçiveniñ şeffaf olmama derecesi</string>
+    <string name="opacity">Şeffaf olmama derecesi</string>
+    <string name="font_style">Şrift üslübi</string>
+    <string name="bold">Qalın</string>
+    <string name="italics">İtalik</string>
+    <string name="clear_website_icon_cache">Sayt işaretçikleriniñ keşini temizle</string>
+    <string name="clear_website_icon_cache_description">Baş saifedeki saylanğan saytlarnıñ bütün işaretçikleri silinecek. Er bir işaretçik ait olğan saytqa tekrar kirgende yañıdan indirilecek.</string>
+    <string name="favorite_icon">Saylanğan saytnıñ işaretçigi</string>
+    <string name="save">Saqla</string>
+    <string name="reset_menu">Menü ilk alına qaytarılacaq.</string>
+    <string name="reset_context_menu">Kontekst menüsi ilk alına qaytarılacaq.</string>
+    <string name="reset_to_default_settings">İlk sazlamalarğa qaytar</string>
+    <string name="manage_favorites">Saylanğanlarnı idare et</string>
+    <string name="check_for_updates">Yañartmalarnı teşker</string>
+    <string name="download_file">İndir</string>
+    <string name="delete_hint">Sil (%1$d)</string>
+    <string name="follow_system_dark_mode_on">Sistemanıñ qaranlıq rejimine uyuv açıq</string>
+    <string name="scoped_search">Qıdır: %1$s</string>
+    <string name="add_shortcut">Qısqa yol qoş</string>
+    <string name="need_shortcut_permission">İzin berilmedi. Sazlamalarda bu programma içün “Baş ekranda qısqa yollar yarat” iznini beriñiz.</string>
+    <string name="create_shortcut_successfully">%1$s içün qısqa yol yaratıldı</string>
+    <string name="update_shortcut_successfully">%1$s içün qısqa yol yañılandı</string>
+    <string name="today">Bugün</string>
+    <string name="yesterday">Tünevin</string>
+    <string name="same_year_date_format">EEE, MMM dd</string>
+    <string name="default_date_format">EEE, MMM dd, yyyy</string>
+    <string name="view_certificate">Sertifikatnı köster</string>
+    <string name="certificate_info">Sertifikat aqqında malümat</string>
+    <string name="certificate_detail"><![CDATA[
+        <b>Kimge berildi</b><br />
+        <b>Umumiy ad (CN)</b><br />
+        %1$s
+        <br /><b>Teşkilât (O)</b><br />
+        %2$s
+        <br /><b>Teşkilât bölügi (OU)</b><br />
+        %3$s
+        <br /><br /><b>Kim berdi</b><br />
+        <b>Umumiy ad (CN)</b><br />
+        %4$s
+        <br /><b>Teşkilât (O)</b><br />
+        %5$s
+        <br /><br /><b>Keçerlilik müddeti</b><br />
+        <b>Berilgen tarih</b><br />
+        %6$s
+        <br /><b>Müddetiniñ bitüv tarihi</b><br />
+        %7$s
+        <br />
+    ]]></string>
+    <string name="no_certificate">Saytnıñ sertifikatı yoq.</string>
+    <string name="site_conf_enabled">Sayt sazlamaları (açıq)</string>
+    <string name="do_not_sell_or_share">Malümatnı satma ve paylaşma</string>
+    <string name="do_not_sell_or_share_description">Gizliligimni qorçalamaq içün sayttan malümatımnı satmamasını ve paylaşmamasını rica et (tecribe)</string>
+    <string name="email_me">Maña e-mail yolla</string>
+    <string name="scan_qr_code">QR kodunı tara</string>
+    <string name="scan_qr_code_from_image">Resimdeki QR kodunı tara</string>
+    <string name="switch_flash">Fenerni aç ya da qapat</string>
+    <string name="qr_code_scan_result">QR kodunı tarav neticesi</string>
+    <string name="qr_code_not_detected">QR kodu tapılmadı</string>
+    <string name="save_qr_code_successfully">QR kodu galereyağa saqlandı</string>
+    <string name="description_with_number">%1$s (%2$d)</string>
+    <string name="last_hour">Soñki bir saat</string>
+    <string name="today_and_yesterday">Bugün ve tünevin</string>
+    <string name="last_seven_days">Soñki 7 kün</string>
+    <string name="all_time">Bütün vaqıt</string>
+    <string name="history_will_be_cleared">Şu devirniñ baquv keçmişi temizlenecek: %1$s.</string>
+    <string name="save_as_pdf">PDF olaraq saqla</string>
+    <string name="export">Eksport et</string>
+    <string name="export_successfully">Muvafaqiyetnen eksport etildi</string>
+    <string name="stop_loading_description">Via aşağıdaki saifeniñ yüklenmesini toqtattı:</string>
+    <string name="stop_loading_reason">Sebep şu süzgüçtir:</string>
+    <string name="continue_loading">Yüklevni devam et</string>
+    <string name="ask_to_allow_webpage_to_copy_text">%DOMAIN% saytından metinni kopiyalamaq istegeniñizge eminsiñizmi?</string>
+    <string name="deny">İzin berme</string>
+    <string name="search_bar_style">Satır üslübi</string>
+    <string name="search_bar_style_line">Sızıq</string>
+    <string name="search_bar_style_rectangle">Tüzköşelik</string>
+    <string name="favorites_icon_style">İşaretçik üslübi</string>
+    <string name="favorites_icon_style_icon_first">Evvel işaretçik</string>
+    <string name="favorites_icon_color">İşaretçik tüsü</string>
+    <string name="favorites_icon_color_colorful">Renkli</string>
+    <string name="search_location">Qıdıruv yeri</string>
+    <string name="address_bar">Adres satırı</string>
+    <string name="search_bar_effect">Satır effekti</string>
+    <string name="search_bar_effect_blur">Bulanıq</string>
+    <string name="transparent">Şeffaf</string>
+    <string name="search_part">Qıdıruv qısmı</string>
+    <string name="hide">Gizle</string>
+    <string name="show">Köster</string>
+    <string name="background_color">Tüs</string>
+    <string name="image">Resim</string>
+    <string name="favorites_clear_icons">İşaretçiklerni temizle</string>
+    <string name="theme_color">Mevzu tüsü</string>
+    <string name="theme_color_dark">Qaranlıq</string>
+    <string name="theme_color_light">Yarıq</string>
+    <string name="processing_blob_data">Blob malümatı işlene…</string>
+    <string name="blob_download_error">%1$s (B%2$02d)</string>
+    <string name="blob_error_unknown">Blob indirilemedi</string>
+    <string name="blob_error_source">Menba saifesinden indirmek mümkün degil</string>
+    <string name="blob_error_fetch">Blob malümatı alınamadı</string>
+    <string name="blob_error_read">Blob malümatı oqulamadı</string>
+    <string name="blob_error_timeout">Blob malümatını yibermek içün ayırılğan vaqıt bitti</string>
+    <string name="blob_error_interrupted">Saife deñişti, Blob indirmesi kesildi</string>
+    <string name="blob_error_cache">Blob keş faylını işlemek mümkün degil</string>
+    <string name="blob_error_data">Blob yiberüv malümatı yañlış</string>
+    <string name="tineye">TinEye</string>
+    <string name="wechat_official_account">WeChat resmiy esabı</string>
+    <string name="wechat_scan_to_follow">“Via浏览器” resmiy esabına abone olmaq içün WeChat ile tarañız</string>
+    <string name="notification_channel_downloads">İçindekilerni indir</string>
+    <string name="notification_channel_foreground">Ög plandaki bildiriş</string>
+    <string name="download_progress">%1$s/%2$s</string>
+    <string name="download_progress_indeterminate">%1$s</string>
+    <string name="download_status_paused">Muvaqqat toqtatıldı</string>
+    <string name="download_action_pause">Muvaqqat toqtat</string>
+    <string name="download_action_resume">Devam et</string>
+    <string name="app_downloading_files">Via fayllarnı indire</string>
+    <string name="app_downloading_files_subtitle">İndirmelerni körmek içün toqunıñız</string>
+    <string name="built_in_download_manager">Qurulğan indirmeler idarecisi</string>
+    <string name="deselect_all">Saylavnı lâğu et</string>
+    <string name="confirm_delete_selected_download_tasks">Bu indirme vazifeleri silinsinmi (episi %1$d)?</string>
+    <string name="file_name">Fayl adı</string>
+    <string name="rename">Adını deñiştir</string>
+    <string name="re_download_description">Mevcut fayl silinecek ve %1$s yañıdan indirilecek.</string>
+    <string name="share_image">Resimni paylaş</string>
+    <string name="copy_image">Resimni kopiyala</string>
+    <string name="confirm_proceed_with_insecure_connection">%1$s ile bağlantı emniyetli degil:\n%2$s\nKene de devam etilsinmi?</string>
+    <string name="ssl_warning_dont_ask_again">Bu oturımda bir daa sorama</string>
+    <string name="ssl_warning_certificate_untrusted">Sertifikat işançlı degil</string>
+    <string name="ssl_warning_certificate_date_invalid">Sertifikatnıñ tarihi yañlış</string>
+    <string name="ssl_warning_certificate_expired">Sertifikatnıñ müddeti bitken</string>
+    <string name="ssl_warning_certificate_domain_mismatch">Sertifikattaki domen saytnıñ domenine uyğun kelmey</string>
+    <string name="ssl_warning_certificate_invalid">Sertifikat keçersiz</string>
+    <string name="ssl_warning_certificate_not_yet_valid">Sertifikat daa quvetke kirmedi</string>
+    <string name="the_site">Sayt</string>
+    <string name="go_back">Keri qayt</string>
+    <string name="hide_popup_window">Açılğan pencereni gizle</string>
+    <plurals name="open_tabs">
+        <item quantity="zero">0 sekme</item>
+        <item quantity="one">1 sekme</item>
+        <item quantity="other">%d sekme</item>
+    </plurals>
+    <string name="qr_code">QR kodu</string>
+    <string name="download_speed_unknown">Malümat yoq</string>
+    <string name="download_eta_unknown">-</string>
+    <plurals name="hours_left">
+        <item quantity="zero">0 saat qaldı</item>
+        <item quantity="one">1 saat qaldı</item>
+        <item quantity="other">%d saat qaldı</item>
+    </plurals>
+    <plurals name="mins_left">
+        <item quantity="zero">0 daqqa qaldı</item>
+        <item quantity="one">1 daqqa qaldı</item>
+        <item quantity="other">%d daqqa qaldı</item>
+    </plurals>
+    <plurals name="secs_left">
+        <item quantity="zero">0 saniye qaldı</item>
+        <item quantity="one">1 saniye qaldı</item>
+        <item quantity="other">%d saniye qaldı</item>
+    </plurals>
+    <string name="ignore_site_message_for_a_minute">Bu saytnıñ haberini bir daqqa kösterme</string>
+    <string name="download_status_waiting_for_network">Ağ beklene</string>
+    <string name="download_failed_with_reason">İndirmek mümkün olmadı: %1$s</string>
+    <string name="remove_identifying_headers">Kimlikni belgilegen serlevalarnı sil</string>
+    <string name="remove_identifying_headers_description">Bu ayar açıq olsa, X-Requested-With ve X-Wap-Profile serlevaları boş qalır. Bu sebepten bazı saifeler doğru çalışmay bile.</string>
+    <string name="agent_windows_chrome">Windows (Chrome)</string>
+    <string name="agent_windows_ie11">Windows (IE 11)</string>
+    <string name="agent_android_phone">Android (telefon)</string>
+    <string name="agent_android_tablet">Android (planşet)</string>
+    <string name="agent_ipad">iPad</string>
+    <string name="agent_osx">macOS</string>
+    <string name="toutiao">Toutiao</string>
+    <string name="download_filter_all">Episi</string>
+    <string name="download_filter_others">Başqaları</string>
+    <string name="download_filter_documents">Vesiqalar</string>
+    <string name="download_filter_video">Video</string>
+    <string name="download_filter_apk">APK</string>
+    <string name="download_filter_audio">Audio</string>
+    <string name="download_filter_archives">Arhivler</string>
+    <string name="simple_guide_of_writing_userscript"><![CDATA[
+        <b>Metamalümat bloku</b><br />
+        Metamalümat şu formatta olmalı:<br />
+        <tt>
+        // ==UserScript==<br />
+        // @key value<br />
+        // ==/UserScript==
+        </tt>
+        <br /><br />
+        <b><tt>@name</tt></b>: Qullanıcı skriptiniñ adı.
+        <br /><br />
+        <b><tt>@namespace</tt></b>: <tt>@namespace</tt> ve <tt>@name</tt> bir arada qullanıcı skriptiniñ birden-bir kimligini belgiley.
+        <br /><br />
+        <b><tt>@match/@exclude-match</tt></b>: Skriptniñ çalıştırılıp çalıştırılmaycağını belgilegen qaideler. <tt>@match</tt> qullanmaq tevsiye etile, <tt>@include</tt> eskirgen.
+        <br /><br />
+        <b><tt>@include/@exclude</tt></b>: Skriptniñ çalıştırılıp çalıştırılmaycağını belgilevniñ eski usulı.
+        <br /><br />
+        <b><tt>@noframes</tt></b>: Skriptni tek eñ yuqarı seviyedeki saifede çalıştır. Freymlerde ve içki freymlerde çalıştırma. Bu teg qıymet almay.
+        <br /><br />
+        <b><tt>@version</tt></b>: Qullanıcı skriptiniñ versiyası.
+        <br /><br />
+        <b><tt>@description</tt></b>: Qullanıcı skriptiniñ tarifi.
+        <br /><br />
+        <b><tt>@author</tt></b>: Qullanıcı skriptiniñ müellifi.
+        <br /><br />
+        <b><tt>@require</tt></b>: Skript içün kerekli menba. Meselâ, <br /><tt>// @require https://my.cdn.com/jquery.js</tt>.
+        <br /><br />
+        <b><tt>@run-at</tt></b>: Skriptniñ ne vaqıt çalıştırılacağını belgiley. <tt>document-start</tt> saife yüklenmezden evel, <tt>document-end</tt> saife yüklengenden soñ, <tt>document-idle</tt> ise saife boş turğan vaqıtta skriptni qoşa.
+        <br /><br />
+        <b><tt>@grant</tt></b>: Skript çalışqanda angi mahsus GM_* API funktsiyalarını qullanmağa izin berilecegini belgileñiz.<br />
+        <br /><br />
+        <b><tt>@downloadURL</tt></b>: Skriptni indirmek içün URL adresi.
+        <br /><br />
+        <b><tt>@supportURL</tt></b>: Skriptniñ yardım saifesiniñ URL adresi.
+        <br /><br />
+        <b><tt>@homepageURL</tt></b>: Skriptniñ baş saifesiniñ URL adresi.
+        <br /><br />
+        <b>GM_* API funktsiyaları</b><br />
+        <tt>GM_*</tt> Via bergen mahsus API funktsiyalarıdır. Şimdi şu funktsiyalar desteklene: <br/>
+        <tt>GM_getValue/GM_setValue/GM_deleteValue/GM_listValues/GM_getResourceText/GM_getResourceURL/GM_addElement/GM_addStyle/GM_setClipboard/GM_xmlhttpRequest/GM_download/GM_registerMenuCommand/GM_unregisterMenuCommand</tt>.
+        <br /><br />
+        <b>Uyğunlıqnı teşkerüv</b><br />
+        <tt>@match</tt> URL adresiniñ uyğunlıq qaidesini belgiley. <tt>@exclude-match</tt> ise uyğun kelgen adreslerni <tt>@exclude</tt> kibi istisna ete.
+        <br /><br />
+        Meselâ:<br />
+        <tt>
+        // @match https://www.google.com/something <br />
+        // @match https://www.google.com/any/* <br />
+        // @exclude-match https://www.google.com/any/not_me
+        </tt>
+        <br /><br />
+    ]]></string>
+    <string name="install_script_successfully">“%1$s” muvafaqiyetnen quruldı!</string>
+    <string name="install_script_failed_unknown">“%1$s” qurulamadı!</string>
+    <string name="install_script_failed_dependency_error">“%1$s” içün kerekli fayl indirilemedi!</string>
+    <string name="install_script">Skriptni qur</string>
+    <string name="confirm_install_script">“%1$s” (%2$s) skriptini qurmaq istegeniñizge eminsiñizmi?</string>
+    <string name="reinstall_script">Skriptni yañıdan qur</string>
+    <string name="confirm_reinstall_script">“%1$s” (%2$s) skriptini yañıdan qurmaq istegeniñizge eminsiñizmi?</string>
+    <string name="update_script">Skriptni yañıla</string>
+    <string name="confirm_update_script">“%1$s” (%2$s -&gt; %3$s) skriptini yañılamaq istegeniñizge eminsiñizmi?</string>
+    <string name="parsing_script">Skript talil etile…</string>
+    <string name="add_metadata_block">Metamalümat blokunı qoş</string>
+    <string name="confirm_add_metadata_block">Skriptte metamalümat bloku yoq, onıñ içün skriptni saqlamaq mümkün degil. Standart metamalümat bloku qoşulsınmı?</string>
+    <string name="confirm_close_all_tabs_before_disabling_incognito_mode">Gizli rejimni qapatmazdan evvel bütün sekmeler qapatılsınmı?</string>
+    <string name="close">Qapat</string>
+    <string name="keep">Açıq qaldır</string>
+    <string name="folder_with_name">%1$s papkası</string>
+    <string name="splash_agreement">Via brauzerini qullanaraq %1$s ve %2$s ile razı olasıñız.</string>
+    <string name="view_cookies">Cookie fayllarını köster</string>
+    <string name="cookies_for_site">%1$s içün cookie faylları</string>
+    <string name="no_cookies">Cookie faylları yoq.</string>
+    <string name="cookies_for_site_cleared">%1$s içün cookie fayllarınıñ içi boşatıldı</string>
+    <string name="site_does_not_support_resource_sniffing">Bu saytta resurslarnı tapuv funktsiyası çalışmay</string>
+    <string name="expand_text">Metinni aç</string>
+    <string name="collapse_text">Metinni qısqart</string>
+    <string name="clear_text">Metinni temizle</string>
+    <string name="search_suggestions">Qıdıruv teklifleri</string>
+    <string name="search_suggestions_description">Adres satırını qullanğanda teklif et</string>
+    <string name="open_tabs">Açıq sekmeler</string>
+    <string name="fill_in_text">Metinni toldur</string>
+    <string name="default_location">Standart yer</string>
+    <string name="choose_folder">Papka saylañız…</string>
+    <string name="permission_denied">İzin berilmedi</string>
+    <string name="reselect_download_location">İndirme papkasına irişim izni keri alındı. İndirme papkasını tekrar saylañız.</string>
+    <string name="target_language">Tercime tili</string>
+    <string name="saucenao">SauceNAO</string>
+    <string name="iqdb">IQDB</string>
+    <string name="iqdb_3d">3D IQDB</string>
+    <string name="whatanime">WhatAnime</string>
+    <string name="ascii2d">Ascii2D</string>
+    <string name="scripts_for_site">%1$s içün skriptler</string>
+    <string name="disabled">Qapalı</string>
+    <string name="enabled">Açıq</string>
+    <string name="view_in_settings">Sazlamalarda köster</string>
+    <string name="reset">İlk alına qaytar</string>
+    <string name="reset_site_conf">%1$s saytınıñ sazlamaları ilk alına qaytarılacaq.</string>
+    <string name="ignore_ssl_warnings">SSL sertifikatı tenbilerine diqqat etme</string>
+    <string name="ignore_ssl_warnings_description">Diqqat! SSL sertifikatı tenbilerine diqqat etmeseñiz, saytnen bağlantı emniyetsiz ola bile.</string>
+    <string name="risks_of_ignoring_ssl_warnings">SSL sertifikatları saytnıñ kimligini teşkermek ve bağlantını şifrelemek içün qullanıla. Bu, mektüpni bir zarfqa qoyıp yollamağa beñzey. Zarfnı tek siz ve sayt açıp, mektüpni oquy bilesiz.\n\nSSL tenbilerine diqqat etmeseñiz, saytnen bağlantı emniyetsiz ola bile ve yiberilgen malümatıñız çalına bile. Bu, mektüpni yırtıq zarfta yollamağa beñzey. Sertifikatnı sahteleştirgen adam zarfnı açıp oquy bile.</string>
+    <string name="ignore_ssl_warnings_confirmation">Bağlantınıñ emniyetsiz ola bilecegini bilem</string>
+    <string name="close_all_tabs">Bütün sekmelerni qapat</string>
+    <string name="close_other_tabs">Başqa sekmelerni qapat</string>
+    <string name="close_tabs_to_the_bottom">Aşağıdaki sekmelerni qapat</string>
+    <string name="close_tabs_to_the_top">Yuqarıdaki sekmelerni qapat</string>
+    <string name="close_tabs_to_the_left">Soldaki sekmelerni qapat</string>
+    <string name="close_tabs_to_the_right">Sağdaki sekmelerni qapat</string>
+    <string name="permission_request">%1$s şunı qullanmaq istey</string>
+    <string name="list_item_dash">- %1$s</string>
+    <string name="add_site_exception">Sayt içün istisna qoş</string>
+    <string name="blocked">Bloklandı</string>
+    <string name="allowed">İzin berildi</string>
+    <string name="exception">İstisna</string>
+    <string name="block">Blokla</string>
+    <string name="allow">İzin ber</string>
+    <string name="all_sites">Bütün saytlar</string>
+    <string name="category_basics">Esas sazlamalar</string>
+    <string name="category_permissions">İzinler</string>
+    <string name="agent_add_site_exception">Ayrı bir sayt içün User-Agent belgile.</string>
+    <string name="images">Resimler</string>
+    <string name="images_allowed_description">Saytlarğa resimlerni yüklemege izin ber</string>
+    <string name="images_allowed_via_wifi_description">Saytlarğa resimlerni tek Wi-Fi vastasınen yüklemege izin ber</string>
+    <string name="images_allowed_via_wifi_description_short">Tek Wi-Fi vastasınen izin berildi</string>
+    <string name="images_add_site_exception_allow">Ayrı bir saytta resimlerni köster.</string>
+    <string name="images_add_site_exception_block">Ayrı bir saytta resimlerni blokla.</string>
+    <string name="javascript">JavaScript</string>
+    <string name="javascript_allowed_description">Saytlarğa JavaScript çalıştırmağa izin ber</string>
+    <string name="javascript_add_site_exception_allow">Ayrı bir saytta JavaScript çalıştırmağa izin ber.</string>
+    <string name="javascript_add_site_exception_block">Ayrı bir saytta JavaScript çalıştırılmasını blokla.</string>
+    <string name="cookies">Cookie faylları</string>
+    <string name="cookies_allowed_description">Saytlarğa cookie malümatını saqlamağa ve oqumağa izin ber</string>
+    <string name="cookies_allowed_except_third_party_description_short">Üçünci taraflardan ğayrı episine izin berildi</string>
+    <string name="popups">Açılğan pencereler</string>
+    <string name="popups_ask_first_description">Saytlarğa açılğan pencerelerni köstermege izin bermezden evvel sora</string>
+    <string name="clipboard">Alış-veriş buferi</string>
+    <string name="clipboard_ask_first_description">Saytlarğa alış-veriş buferini qullanmağa izin bermezden evvel sora</string>
+    <string name="clipboard_allowed_description">Saytlarğa alış-veriş buferini qullanmağa izin ber</string>
+    <string name="clipboard_blocked_description">Saytlarnıñ alış-veriş buferini qullanmasını blokla</string>
+    <string name="clipboard_add_site_exception_allow">Ayrı bir saytqa alış-veriş buferini qullanmağa izin ber.</string>
+    <string name="clipboard_add_site_exception_block">Ayrı bir saytnıñ alış-veriş buferini qullanmasını blokla.</string>
+    <string name="location1">Yerleşüv yeri</string>
+    <string name="location_ask_first_description">Saytlarğa yerleşüv yeriñizni bilmege izin bermezden evvel sora</string>
+    <string name="camera">Kamera</string>
+    <string name="camera_ask_first_description">Saytlarğa kameranı qullanmağa izin bermezden evvel sora</string>
+    <string name="microphone">Mikrofon</string>
+    <string name="microphone_ask_first_description">Saytlarğa mikrofonnı qullanmağa izin bermezden evvel sora</string>
+    <string name="on">Açıq</string>
+    <string name="off">Qapalı</string>
+    <string name="default_description">%1$s (standart)</string>
+    <string name="grant">İzin ber</string>
+    <string name="skins">Körüniş mevzuları</string>
+    <string name="load_skin">Mevzunı yükle</string>
+    <string name="load_skin_failed">Mevzu yüklenemedi</string>
+    <string name="skin_changed">Mevzu deñişti</string>
+    <string name="skin_icons">Mevzu işaretçikleri</string>
+    <string name="skin_icon_ui">İnterfeys işaretçikleri</string>
+    <string name="skin_icon_menu">Menü işaretçikleri</string>
+    <string name="import_script_from_url">URL adresinden skript import et</string>
+    <string name="import_script_from_file">Fayldan skript import et</string>
+    <string name="script_invalid">Skript keçersiz</string>
+    <string name="open_app">Programmanı aç</string>
+    <string name="open_app_ask_first_description">Saytlarğa programmañıznı açmağa izin bermezden evvel sora</string>
+    <string name="open_app_allowed_description">Saytlarğa programmañıznı açmağa izin ber</string>
+    <string name="open_app_blocked_description">Saytlarnıñ programmañıznı açmasını blokla</string>
+    <string name="open_app_add_site_exception_allow">Ayrı bir saytqa programmañıznı açmağa izin ber.</string>
+    <string name="open_app_add_site_exception_block">Ayrı bir saytnıñ programmañıznı açmasını blokla.</string>
+    <string name="update_interval">Yañılav aralığı</string>
+    <string name="never">İç bir vaqıt</string>
+    <string name="every_day">Er kün</string>
+    <string name="every_3_days">Er 3 künde</string>
+    <string name="every_week">Er afta</string>
+    <string name="every_15_days">Er 15 künde</string>
+    <string name="adblock_add_site_exception_on">Ayrı bir saytta reklama bloklavnı aç.</string>
+    <string name="adblock_add_site_exception_off">Ayrı bir saytta reklama bloklavnı qapat.</string>
+    <string name="sync">Sinhronlaştır</string>
+    <string name="sync_webdav">WebDAV</string>
+    <string name="sync_webdav_user">%1$s (WebDAV)</string>
+    <string name="webdav_configuration">WebDAV sazlamaları</string>
+    <string name="webdav_digest_access_authentication">Digest vastasınen kimlik teşkerile</string>
+    <string name="no_configuration">Sazlanmağan</string>
+    <string name="has_never_been_synced">İç bir kere sinhronlaştırılmağan</string>
+    <string name="synced_">Sinhronlaştırıldı: %1$s</string>
+    <string name="auto_sync">Avtomatik sinhronlaştıruv</string>
+    <string name="sync_data">Malümatnı sinhronlaştır</string>
+    <string name="delimiter">, </string>
+    <string name="sync_completed">Sinhronlaştıruv bitti</string>
+    <string name="sync_partial_failure">Malümatnıñ bir qısmı sinhronlaştırılamadı</string>
+    <string name="sync_type_separator">", "</string>
+    <string name="sync_type_error">%1$s: %2$s</string>
+    <string name="sync_failed">Sinhronlaştırmaq mümkün olmadı</string>
+    <string name="webdav_error_request">WebDAV talabı yerine ketirilmedi.</string>
+    <string name="webdav_error_sync">WebDAV sinhronlaştırması muvafaqiyetsiz oldı. Soñra tekrar deñeñiz.</string>
+    <string name="webdav_error_with_details">%1$s (%2$s)</string>
+    <string name="webdav_trust_self_signed">Özü imzalağan sertifikatlarğa işan (telükeli)</string>
+    <string name="webdav_error_host">WebDAV serveriniñ adresi tapılmadı. Adresni ve ağ bağlantıñıznı teşkeriñiz.</string>
+    <string name="webdav_error_connection">WebDAV serverine bağlanmaq mümkün olmadı. Serverniñ adresini ve portunı teşkeriñiz.</string>
+    <string name="webdav_error_route">WebDAV serverine irişmek mümkün degil. Ağ bağlantıñıznı teşkeriñiz.</string>
+    <string name="webdav_error_timeout">WebDAV talabı içün ayırılğan vaqıt bitti. Soñra tekrar deñeñiz.</string>
+    <string name="webdav_error_socket">WebDAV bağlantısı qurulamadı. Ağ bağlantıñıznı teşkerip tekrar deñeñiz.</string>
+    <string name="webdav_error_eof">WebDAV bağlantısı beklenilmeden kesildi. Soñra tekrar deñeñiz.</string>
+    <string name="webdav_error_certificate">WebDAV serveriniñ sertifikatı teşkerilemedi. Serverniñ adresini ve sertifikatını teşkeriñiz.</string>
+    <string name="webdav_error_tls">WebDAV serverine emniyetli bağlantı qurulamadı. Ağ bağlantıñıznı ve serverniñ TLS sazlamalarını teşkeriñiz.</string>
+    <string name="webdav_error_401">WebDAV kimlik teşkerüvi muvafaqiyetsiz oldı. Qullanıcı adıñıznı ve paroliñizni teşkeriñiz.</string>
+    <string name="webdav_error_403">WebDAV içün irişim izni berilmedi. Papka izinlerini teşkeriñiz.</string>
+    <string name="webdav_error_404">WebDAV resursı tapılmadı. Server adresini ve yolunı teşkeriñiz.</string>
+    <string name="webdav_error_405">Server bu WebDAV ameline izin bermey. Server adresini teşkeriñiz.</string>
+    <string name="webdav_error_407">Proksi serveri kimlik teşkerüvini talap ete.</string>
+    <string name="webdav_error_413">Fayl WebDAV yüklev sıñırından büyük.</string>
+    <string name="webdav_bookmark_locked">Buluttaki saife işaretleri kilitlengen. 15 daqqadan soñ tekrar deñeñiz.</string>
+    <string name="webdav_bookmark_lock_unknown_age">Server bookmarks.html.lock faylınıñ doğru deñiştirilüv vaqıtını bildirmedi. Bu faylnı tek bir cihaz da saife işaretlerini sinhronlaştırmağanına emin olğandan soñ siliñiz.</string>
+    <string name="webdav_error_423">WebDAV resursı kilitlengen. Soñra tekrar deñeñiz.</string>
+    <string name="webdav_error_429">Pek çoq WebDAV talabı yiberildi. Soñra tekrar deñeñiz.</string>
+    <string name="webdav_error_503">WebDAV hızmeti muvaqqat olaraq çalışmay. Soñra tekrar deñeñiz.</string>
+    <string name="webdav_error_507">WebDAV serverinde yeterli boş yer yoq.</string>
+    <string name="password_unchanged">Parol (deñişmedi)</string>
+    <string name="enable_video_player_gestures">Video oynatıcısında işaretlerni aç</string>
+    <string name="enable_video_player_gestures_description">Tam ekranda video oynatqanda, mümkün olsa, parmaqnı taydırıp videonıñ yerini, ekran yarıqlığını ve sesni sazlamağa izin ber</string>
+    <string name="external_video_player">Tış video oynatıcısı</string>
+    <string name="external_video_player_description">Videonı oynatmaq içün tış oynatıcı saylağanda şunı qullan</string>
+    <string name="player_system_sharing">Sistemanıñ paylaşuv funktsiyası</string>
+    <string name="request_to_download_full_script">Skript tam degil ve çalışmay. Tam skriptni indirmek isteysiñizmi?</string>
+    <string name="data_app_cache">Programma keşi</string>
+    <string name="sync_manually">Elnen sinhronlaştır</string>
+    <string name="migration_guide">Köçüv yolköstergiçi</string>
+    <string name="cloud_migration_notice">Via Cloud 2027 senesi yanvarnıñ 31-inde qapatılacaq.\n\nSuniy zekâ yardımınen yapılğan kiber ücümler sıqlaşqanı sayın hızmetni devam ettirmek qıyınlaşa. Meseleni etraflıca tüşüngenden soñ hızmetni qapatmaq aqqında qıyın bir qarar aldıq. Malümatıñıznı qorçalamaq içün bunı mesüliyetli bir adım dep bilemiz. Bu qarar Via funktsiyalarını yahşılaştırmağa ve programmanı qullanuvnı qolaylaştırmağa daa çoq diqqat ayırmağa imkân berecek.\n\nCihazlarıñız arasında daa qararlı ve işançlı sinhronlaştıruv içün WebDAV hızmetine keçe bilesiz. O, avtomatik sinhronlaştıruvnı destekley ve daa çoq çeşit malümatnı sinhronlaştırmağa imkân bere.\n\nVia brauzerine daima destek olğanıñız içün sağ oluñız. Malümatıñıznı coymamaq içün aşağıdan serveriñizni saylap, hızmet qapatılmazdan evvel saife işaretleriñizni indiriñiz:</string>
+    <string name="sync_push_description">Serverdeki malümat yerine cihazdaki malümatnı yaz</string>
+    <string name="sync_push_confirm">Serverdeki malümat silinip, yerine cihazdaki malümat yazılsınmı?</string>
+    <string name="sync_pull_description">Cihazdaki malümat yerine serverdeki malümatnı yaz</string>
+    <string name="bookmark_conflict_title">Saife işaretlerinde uyuşmamazlıq</string>
+    <string name="bookmark_conflict">Malümat versiyasını saylañız. Buluttaki soñki yañılav: %1$s.</string>
+    <string name="unknown">Bilinmegen</string>
+    <string name="bookmark_conflict_changed">Uyuşmamazlıq tapılğandan soñ saife işaretleri deñişti. Soñki deñişikliklerni körmek içün tekrar sinhronlaştırıñız.</string>
+    <string name="bookmark_use_cloud">Bulut</string>
+    <string name="bookmark_use_local">Yerli</string>
+    <string name="bookmarks_updated">Saife işaretleri yañılandı</string>
+    <string name="sync_pull_confirm">Cihazdaki malümat silinip, yerine serverdeki malümat yazılsınmı?</string>
+    <string name="mark_as_ad_expand">Kenişlet</string>
+    <string name="mark_as_ad_shrink">Kiçilt</string>
+    <string name="mark_as_ad_move_view">Körünişni taşı</string>
+    <string name="page_redirection">Saifeni başqa adreske yollav</string>
+    <string name="page_redirection_allowed_description">Saifeni er angi URL adresine yollamağa izin ber</string>
+    <string name="page_redirection_ask_first_description">Saifeni başqa menbalı URL adresine yollamazdan evvel sora</string>
+    <string name="page_redirection_ask_first_description_short">Başqa menbağa yollamazdan evvel sora</string>
+    <string name="page_redirection_add_site_exception_allow">Ayrı bir saytta saifeni er angi URL adresine yollamağa izin ber.</string>
+    <string name="page_redirection_add_site_exception_ask_first">Ayrı bir saytta başqa menbağa yollamazdan evvel sora.</string>
+    <string name="allow_page_redirection_to_msg">Saifeni %1$s adresine yollamağa izin berilsinmi?</string>
+    <string name="allow_page_redirection_msg">Saifeni başqa adreske yollamağa izin berilsinmi?</string>
+    <string name="sort">Sırala</string>
+    <string name="new_folder">Yañı papka</string>
+    <string name="page_up">Bir saife yuqarı</string>
+    <string name="page_down">Bir saife aşağı</string>
+    <string name="select_action">Amelni sayla</string>
+    <string name="tab_actions">Sekme amelleri</string>
+    <string name="feature_actions">Funktsiya amelleri</string>
+    <string name="address_bar_actions">Adres satırı amelleri</string>
+    <string name="webpage_actions">Veb-saife amelleri</string>
+    <string name="confirm_close_all_tabs">Bütün sekmelerni qapatmaq istegeniñizge eminsiñizmi?</string>
+    <string name="search_in_via">Via içinde qıdır</string>
+    <string name="following_filters_invalid">Şu süzgüçlerniñ formatı yañlış:</string>
+    <string name="customize_menu">Menüni sazla</string>
+    <string name="hold_and_drag_to_rearrange_items">Tertipni deñiştirmek içün elementni basıp tutıñız ve çekip taşıñız</string>
+    <string name="hold_and_drag_or_tap_to_add_item">Element qoşmaq içün onı basıp tutıp taşıñız ya da üstüne toqunıñız</string>
+    <string name="enable_tab_bar">Sekmeler panelini aç</string>
+    <string name="enable_scripts">Skriptlerni aç</string>
+    <string name="scripts_enabled">Skriptler açıq</string>
+    <string name="print_or_pdf">Bastır / PDF</string>
+    <string name="site_info">Sayt aqqında malümat</string>
+    <string name="is_on">%s açıq</string>
+    <string name="is_off">%s qapalı</string>
+    <string name="is_required">%1$s kirsetiñiz</string>
+    <string name="close_tab_description">Qapat: %s</string>
+    <string name="choose_toolbar_mode_to_enable_tab_bar">Sekmeler panelini açmaq içün aletler paneliniñ başqa körünişini saylañız</string>
+    <string name="import_data_failed_file_too_large">Fayl pek büyük, import etmek mümkün degil</string>
+    <string name="remember_my_choice">Saylavımnı hatırla</string>
+    <string name="microphone_add_site_exception_allow">Ayrı bir saytqa mikrofonnı qullanmağa izin ber.</string>
+    <string name="microphone_add_site_exception_block">Ayrı bir saytnıñ mikrofonnı qullanmasını blokla.</string>
+    <string name="camera_add_site_exception_allow">Ayrı bir saytqa kameranı qullanmağa izin ber.</string>
+    <string name="camera_add_site_exception_block">Ayrı bir saytnıñ kameranı qullanmasını blokla.</string>
+    <string name="tabs">Sekmeler</string>
+    <string name="show_toast_to_undo_closing_tab">Sekmeni qapatuvnı keri almaq içün qısqa bildiriş köster</string>
+    <string name="show_toast_to_undo_closing_tab_description">Gizli rejimde bildiriş kösterilmeycek</string>
+    <string name="open_all">Episini aç</string>
+    <string name="expand_web_content_automatically">Saifeniñ mündericesini avtomatik aç</string>
+    <string name="expand_web_content_automatically_description">Saife açılğanda gizlengen mündericeni avtomatik aç</string>
+    <string name="read_aloud">Sesli oqu</string>
+    <string name="read_aloud_started">Sesli oqumağa başla</string>
+    <string name="cannot_read_this_page_aloud">Bu saifeni sesli oqumaq mümkün degil</string>
+    <string name="tts_failed_to_initialize">Ses sintezi sisteması (TTS) başlatılamadı</string>
+    <string name="fastforward">İleri sar</string>
+    <string name="rewind">Keri sar</string>
+    <string name="add_to_home_screen">Baş ekranğa qoş</string>
+    <string name="certificate_detail_fingerprints"><![CDATA[
+        <b>SHA-256 parmaq izleri</b><br />
+        <b>Sertifikat</b><br />
+        %1$s
+        <br /><b>Açıq anahtar</b><br />
+        %2$s
+        <br />
+    ]]></string>
+    <string name="show_reader">Oquv rejimini köster</string>
+    <string name="hide_reader">Oquv rejimini gizle</string>
+    <string name="reader_is_shown">Oquv rejimi kösterile</string>
+    <string name="reader_is_hidden">Oquv rejimi gizlendi</string>
+    <string name="custom_reader_css">Oquv rejimi içün öz CSS koduñız</string>
+    <string name="reader_mode">Oquv rejimi</string>
+    <string name="the_page_has_not_fully_loaded">Saife daa tam yüklenmedi</string>
+    <string name="more_options">Qoşma imkânlar</string>
+    <string name="link_too_long_to_generate_qr_code">Bağlantı QR kodu yaratmaq içün pek uzun</string>
+    <string name="view_scripts">Skriptlerni köster</string>
+    <string name="exit_message_if_incognito_mode_is_on">Bütün açıq sekmeler silinecek ve olarnı keri ketirmek mümkün olmaycaq. Programmadan çıqmaq isteysiñizmi?</string>
+    <string name="dont_remind_me_again">Bir daa hatırlatma</string>
+    <string name="cannot_work_javascript_is_blocked">Bu funktsiya tek JavaScript içün izin berilgende çalışa.</string>
+    <string name="cannot_work_on_this_site">Bu saytta çalışmay.</string>
+    <string name="one_filter_per_line">Er satırda bir süzgüç.</string>
+    <string name="confirm_save_changes">Deñişiklikler saqlanmadı. Saqlansınmı?</string>
+    <string name="operation_opensettings">Sazlamalarnı aç</string>
+    <string name="file_download_completed">%1$s indirildi</string>
+    <string name="file_download_failed">%1$s indirilemedi</string>
+    <string name="require_confirmation_to_enable_reader_mode">Oquv rejimini köstermek içün tasdıq iste</string>
+    <string name="require_confirmation_to_enable_reader_mode_description_enabled">Adres satırındaki oquv rejimi işaretçigine basqanda evvel menüni köster</string>
+    <string name="require_confirmation_to_enable_reader_mode_description_disabled">Adres satırındaki oquv rejimi işaretçigine basqanda oquv rejimini köster</string>
+    <string name="appearance">Körüniş</string>
+    <string name="open_app_failed">Bağlantını açmaq içün uyğun programma tapılmadı</string>
+    <string name="stop_reading_aloud">Sesli oquvnı toqtat</string>
+    <string name="read_aloud_panel">Sesli oquv paneli</string>
+    <string name="duplicate_tab">Sekmeniñ kopiyasını yarat</string>
+    <string name="clear_search_history">Qıdıruv keçmişini temizle</string>
+    <string name="confirm_clear_search_history">Qıdıruv keçmişini temizlemek istegeniñizge eminsiñizmi?</string>
+    <string name="open">Aç</string>
+    <string name="mark_as_ad_guide">Reklamanı belgilemek içün üstüne basıñız</string>
+    <string name="log_out_webdav">Esaptan çıq</string>
+    <string name="run_at">Çalıştıruv vaqıtı</string>
+    <string name="matches">Uyğunlıqlar</string>
+    <string name="match">Uyğunlıq</string>
+    <string name="add_match">Uyğunlıq qoş</string>
+    <string name="excludes">İstisnalar</string>
+    <string name="exclude">İstisna et</string>
+    <string name="add_exclusion">İstisna qoş</string>
+    <string name="edit_source_code">Menba kodunı deñiştir</string>
+    <string name="confirm_reset_script">Bu skriptni ilk alına qaytarmaq istegeniñizge eminsiñizmi?</string>
+    <string name="exclude_domain">%1$s istisna et</string>
+    <string name="exclude_domain_from_script">%1$s skripti %2$s saytında çalışmaycaq.</string>
+    <string name="search_history">Qıdıruv keçmişi</string>
+    <string name="metaso">Metaso</string>
+    <string name="search_settings">Qıdıruv sazlamaları</string>
+    <string name="search_engines">Qıdıruv sistemaları</string>
+    <string name="search_toolbar">Qıdıruv aletleri paneli</string>
+    <string name="enable_search_toobar">Qıdıruv aletleri panelini aç</string>
+    <string name="invalid_url">Yañlış URL</string>
+    <string name="grant_camera_permission_hint">Kodnı taramaq içün kamerağa izin beriñiz.\nBunıñ içün ekranğa toqunıñız</string>
+    <string name="location_add_site_exception_allow">Ayrı bir saytqa yerleşüv yeriñizni bilmege izin ber.</string>
+    <string name="location_add_site_exception_block">Ayrı bir saytnıñ yerleşüv yeriñizni bilmesini blokla.</string>
+    <string name="site_request_location_permission">%1$s yerleşüv yeriñizni bilmek istey.</string>
+    <string name="site_is_using_your_location">%1$s yerleşüv yeriñizni qullana</string>
+    <string name="text_size_site_exception_add">Ayrı bir sayt içün metin ölçüsini belgile.</string>
+    <string name="only_take_effect_for_current_site">Tek bu saytta qullan</string>
+    <string name="disable_webrtc">WebRTC funktsiyasını qapat</string>
+    <string name="lock">Kilitle</string>
+    <string name="unlock">Kilitni aç</string>
+    <plurals name="delete_selected_confirmation">
+        <item quantity="one">Saylanğan %1$d element silinecek.</item>
+        <item quantity="other">Saylanğan %1$d element silinecek.</item>
+    </plurals>
+    <string name="pip">Resim içinde resim</string>
+    <string name="game_mode">Oyun rejimi</string>
+    <string name="game_mode_on">Oyun rejimi açıq. Çıqmaq içün keri qaytuv tuşuna eki kere basıñız</string>
+    <string name="game_mode_exit">Oyun rejiminden çıqmaq içün bir kere daa basıñız</string>
+    <string name="show_details">Tafsilâtnı köster</string>
+    <string name="hide_details">Tafsilâtnı gizle</string>
+    <plurals name="items">
+        <item quantity="zero">0 element</item>
+        <item quantity="one">1 element</item>
+        <item quantity="other">%d element</item>
+    </plurals>
+    <string name="no_images">Resimler yoq</string>
+    <string name="update_started">Yañılav başlana…</string>
+    <string name="update_scripts_completed">Skriptler yañılandı.</string>
+    <string name="request_item_update">%1$s yañılansınmı?</string>
+    <string name="requires">Kerekli fayllar</string>
+    <string name="resources">Resurslar</string>
+    <string name="name">Adı</string>
+    <string name="version">Versiya</string>
+    <string name="download_url">İndirme adresi</string>
+    <string name="homepage_url">Baş saife adresi</string>
+    <string name="support_url">Yardım saifesiniñ adresi</string>
+    <string name="link_url">URL</string>
+    <string name="file_path">Fayl yolu</string>
+    <string name="updated">Yañılandı</string>
+    <string name="created">Yaratıldı</string>
+    <string name="item_size">Büyükligi</string>
+    <string name="confirm_download_missing_resource">Resurs yoq, onıñ içün skript doğru çalışmay bile. Resurs indirilsinmi?</string>
+    <string name="script_info">Skript aqqında malümat</string>
+    <string name="resource_info">Resurs aqqında malümat</string>
+    <string name="quick_back_add_site_exception_on">Ayrı bir saytta yañıdan yüklemeden keri qaytuvnı aç.</string>
+    <string name="quick_back_add_site_exception_off">Ayrı bir saytta yañıdan yüklemeden keri qaytuvnı qapat.</string>
+    <string name="desktop_mode_add_site_exception_on">Ayrı bir saytta kompyuter rejimini aç.</string>
+    <string name="desktop_mode_add_site_exception_off">Ayrı bir saytta kompyuter rejimini qapat.</string>
+    <string name="no_camera">Kamera yoq</string>
+    <string name="two_row_toolbar">Eki satırlı aletler paneli</string>
+    <string name="experimental">Tecribe</string>
+    <string name="toolbar_settings">Aletler paneliniñ sazlamaları</string>
+    <string name="toolbar">Aletler paneli</string>
+    <string name="user_agent_in_desktop_mode">Kompyuter rejiminde User-Agent</string>
+    <string name="operation_opendownloads">İndirmelerni aç</string>
+    <string name="closed_tabs">Qapatılğan sekmeler</string>
+    <string name="closed_tab">Qapatıldı: %1$s</string>
+    <plurals name="tabs_closed">
+        <item quantity="zero">0 sekme qapatıldı</item>
+        <item quantity="one">1 sekme qapatıldı</item>
+        <item quantity="other">%d sekme qapatıldı</item>
+    </plurals>
+    <string name="find">Tap</string>
+    <string name="google_lens">Google Lens</string>
+    <string name="ai">Suniy zekâ</string>
+    <string name="threads">Subetler</string>
+    <string name="new_thread">Yañı subet</string>
+    <string name="assistant">Yardımcı</string>
+    <string name="send">Yiber</string>
+    <string name="stop">Toqtat</string>
+    <string name="ai_settings">Suniy zekâ sazlamaları</string>
+    <string name="ai_service_provider">Suniy zekâ hızmetini bergen şirket</string>
+    <string name="api_key">API anahtarı</string>
+    <string name="model_id">Model kimligi</string>
+    <string name="message">Haber</string>
+    <string name="markdown">Markdown</string>
+    <string name="plain_text">Adiy metin</string>
+    <string name="operation_ai_pannel">Suniy zekâ panelini aç</string>
+    <string name="clear_messages">Haberlerni temizle</string>
+    <string name="confirm_to_clear">Temizlevni tasdıqla</string>
+    <string name="no_messages">Haberler yoq</string>
+    <string name="select_model">Model sayla</string>
+    <string name="add_model">Model qoş</string>
+    <string name="ai_prompt">Suniy zekâ içün talimat</string>
+    <string name="system_prompt">Sistema talimatı</string>
+    <string name="message_template">Haber şablonı</string>
+    <string name="available_variables">Qullanıla bilgen deñişiciler</string>
+    <string name="var_webpage_url_description">Veb-saifeniñ URL adresi.</string>
+    <string name="var_webpage_title_description">Veb-saifeniñ serlevası.</string>
+    <string name="var_webpage_content_description">Veb-saifeniñ adiy metni.</string>
+    <string name="var_input_description">Kirsetüv meydanındaki metin.</string>
+    <string name="var_time_description">Şimdiki vaqıt yyyy-MM-dd HH:mm:ss EEEE (ZZZZ).</string>
+    <string name="content">Münderice</string>
+    <string name="casual_chat">Serbest subet</string>
+    <string name="copy_all">Episini kopiyala</string>
+    <string name="error_no_ai_service_provider">Suniy zekâ hızmeti saylanmadı</string>
+    <string name="error_no_completion">Cevap yoq</string>
+    <string name="error_http">HTTP hatası: %1$d\n\n%2$s</string>
+    <string name="error_unknown">Bilinmegen hata: %1$s</string>
+    <string name="validate">Teşker</string>
+    <string name="validation_succeeded">Teşkerüv muvafaqiyetnen bitti</string>
+    <string name="validate_failed">Teşkerüv muvafaqiyetsiz oldı</string>
+    <string name="open_key_management_page">API anahtarlarını yaratma ve idare etme saifesini aç</string>
+    <string name="permission_microphone_description">Saytlarda sesnen metin kirsetmek ya da ses yazmaq içün qullanıla</string>
+    <string name="permission_camera_description">Saytlarda foto ya da video çekmek içün qullanıla</string>
+    <string name="permission_summary">%1$s: %2$s</string>
+    <string name="add_favorite">Saylanğanlarğa qoş</string>
+    <string name="favorite_added">Saylanğanlarğa qoşuldı</string>
+    <string name="error_ai_service_provider_invalid">Suniy zekâ hızmetiniñ sazlamaları yañlış</string>
+    <string name="customize_context_menu">Kontekst menüsini sazla</string>
+    <string name="font">Şrift</string>
+    <string name="unable_to_add_font">Şrift qoşulamadı. Hata kodu: %1$d</string>
+    <string name="export_thread">Subetni eksport et</string>
+    <string name="hide_password">Parolni gizle</string>
+    <string name="show_password">Parolni köster</string>
+    <string name="password_manager">Paroller idarecisi</string>
+    <string name="offer_to_save_passwords">Parollerni saqlamaqnı teklif et</string>
+    <string name="sites_that_never_save_passwords">Paroller iç bir vaqıt saqlanmağan saytlar</string>
+    <string name="passwords">Paroller</string>
+    <string name="save_password">Parolni saqla</string>
+    <string name="confirm_save_password">%1$s saytında parol saqlansınmı?</string>
+    <string name="password_saved">Parol saqlandı</string>
+    <string name="update_password">Parolni yañıla</string>
+    <string name="confirm_update_password">%1$s saytında parol yañılansınmı?</string>
+    <string name="password_updated">Parol yañılandı</string>
+    <string name="note">Qayd</string>
+    <string name="password_exists">Bu parol zaten bar</string>
+    <string name="confirm_view_saved_password">%1$s saytında bu qullanıcı adını ve parolni saqladıñız. Körmek isteysiñizmi?</string>
+    <string name="view_password">Parolni köster</string>
+    <string name="unlock_device_to_view_password">Parolni körmek içün cihaznıñ kilitini açıñız</string>
+    <string name="fill_password">Parolni toldur</string>
+    <string name="unlock_device_to_fill_password">Parolni toldurmaq içün cihaznıñ kilitini açıñız</string>
+    <string name="verify_fingerprint">Parmaq iziñizni tasdıqlañız</string>
+    <string name="import_passwords">Parollerni import et</string>
+    <string name="import_passwords_description">CSV faylından parollerni import et</string>
+    <string name="failed_to_import_passwords">Parollerni import etmek mümkün olmadı</string>
+    <string name="passwords_import">%1$d parol import etildi</string>
+    <string name="export_passwords">Parollerni eksport et</string>
+    <string name="export_passwords_description">Malümatıñız başqalarınıñ qoluna tüşmemesi içün parol faylını qullanıp bitirgen soñ siliñiz</string>
+    <string name="unlock_device_to_export_passwords">Parollerni eksport etmek içün cihaznıñ kilitini açıñız</string>
+    <string name="never_for_this_site">Bu sayt içün iç bir vaqıt saqlama</string>
+    <string name="enter_password">Parolni kirsetiñiz</string>
+    <string name="enter_password_for_exporting_data">Gizli malümatnı eksport etesiñiz. Onı şifrelemek içün bir parol kirsetiñiz. Parolni hatırıñızda tutıñız. Onı coysañız, şifrelengen malümatnı import etip olamaysıñız.</string>
+    <string name="password_required">Parol kerek</string>
+    <string name="password_required_for_importing_data">Şifrelengen malümatnı import etesiñiz. Şifreni açmaq ve malümatnı import etmek içün parolni kirsetiñiz. Parol yañlış olsa, tek şifrelenmegen malümat import etilecek.</string>
+    <string name="copy_username">Qullanıcı adını kopiyala</string>
+    <string name="copy_password">Parolni kopiyala</string>
+    <string name="unlock_device_to_copy_password">Parolni kopiyalamaq içün cihaznıñ kilitini açıñız</string>
+    <string name="no_passwords">Paroller yoq</string>
+    <string name="report_abuse">Şikâyet et</string>
+    <string name="reason_distracting_content">Diqqatnı dağıtqan şeyler pek çoq</string>
+    <string name="reason_dangerous_website">Bu sayt telükeli</string>
+    <string name="reason_display_incorrectly">Saife yañlış kösterile</string>
+    <string name="remarks_optional">İzaat (mecburiy degil)</string>
+    <string name="report_submitted">Şikâyet muvafaqiyetnen yiberildi</string>
+    <string name="unknown_website">Bilinmegen sayt</string>
+    <string name="install_script_failed_parse_error">Skriptni talil etmek mümkün olmadı!</string>
+    <string name="fullscreen_0">Er vaqıt köster</string>
+    <string name="open_in_via">Via içinde aç</string>
+    <string name="oops">Ay, hata oldı</string>
+    <string name="disable_custom_tabs">Custom Tabs funktsiyasını qapat</string>
+    <string name="disable_custom_tabs_description">Başqa programmalar Custom Tabs vastasınen bağlantı açqanda başqa adreske yollağan saifeni atlap keç</string>
+    <string name="open_option_pdf_preview">PDF faylına ög baquv</string>
+    <string name="image_saved_to_gallery">Resim galereyağa saqlandı</string>
+    <string name="download_image">Resimni indir</string>
+    <string name="save_and_exit">Saqla ve çıq</string>
+    <string name="playback_speed_description">Oynatuv tezligi, %1$s kere</string>
+    <string name="accessibility_selected">Saylandı</string>
+    <string name="accessibility_not_selected">Saylanmadı</string>
+    <string name="move_tab_previous">Sekmeni evelge taşı</string>
+    <string name="move_tab_next">Sekmeni soñrağa taşı</string>
+    <string name="key_is_set_as_value">%1$s şu şekilde belgilendi: %2$s</string>
+    <string name="search_shortcut">Qıdıruv qısqartması</string>
+    <string name="search_shortcut_description">Bu sistemanen qıdırmaq içün “qısqartma + boşluq + sual” kirsetiñiz, meselâ “g Via”. Boşluqsız eñ çoq 16 işaret qullanıñız. Qısqartmanı qapatmaq içün meydannı boş qaldırıñız.</string>
+    <string name="search_shortcut_invalid">Qısqartma yañlış</string>
+    <string name="search_shortcut_duplicate">Bu qısqartma zaten qullanıla</string>
+    <string name="site_conf_exists">%1$s içün sayt sazlamaları zaten bar.</string>
+    <string name="disable_predictive_back_gesture">Keri qaytuvnı ögden köstergen işaretni qapat</string>
+    <string name="fab_settings_title">Yüzen dögme</string>
+    <string name="fab_preview_hint">Amelini deñiştirmek içün işaretçikke toqunıñız</string>
+    <string name="operation_show_tabs_panel">Sekmeler panelini köster</string>
+    <string name="select_text">Metinni sayla</string>
+    <string name="translate_panel_title">Veb-saifeni tercime et</string>
+    <string name="translate_provider">Tercime hızmeti</string>
+    <string name="auto_translate_site">Bu saytnı avtomatik tercime et</string>
+    <string name="restore_original">Aslını keri ketir</string>
+    <string name="translation_start_failed">Tercime başlatılamadı. Tekrar deñeñiz.</string>
+    <string name="translation_failed">Tercime etilmedi. Soñra tekrar deñeñiz.</string>
+    <string name="translation_paused">Ardı-sıra 5 HTTP talabı yerine ketirilmegeni içün tercime muvaqqat toqtatıldı. Vazifeler saqlandı. Devam etmek içün “Tercime et” dögmesine basıñız.</string>
+    <string name="open_translation_settings">Tercime sazlamalarını aç</string>
+    <string name="translation_settings">Tercime sazlamaları</string>
+    <string name="translation_invalid_response">Tercime hızmetinden yañlış cevap alındı</string>
+    <string name="translation_provider_test_idle">Tercime hızmetine bağlantını teşker</string>
+    <string name="translation_provider_test_testing">Tercime hızmetine bağlantı teşkerile</string>
+    <string name="translation_provider_test_success">Tercime hızmeti çalışa. Tekrar teşkermek içün basıñız</string>
+    <string name="translation_provider_test_error">Tercime hızmetine irişmek mümkün degil. Tekrar teşkermek içün basıñız</string>
+    <string name="translation_loading">Şimdiki münderice tercime etile</string>
+    <string name="translation_complete">Şimdiki münderice tercime etildi</string>
+    <string name="translation_display_mode">Kösterüv rejimi</string>
+    <string name="translation_only">Tek tercime</string>
+    <string name="translation_bilingual">Eki tilde</string>
+    <string name="expand_folder">Kenişlet: %1$s</string>
+    <string name="collapse_folder">Qısqart: %1$s</string>
+    <string name="search">Qıdır</string>
+    <string name="fill_password_for_site">%1$s içün parolni toldur</string>
+    <string name="gestures">İşaretler</string>
+    <string name="video_gesture_settings">Video oynatıcısınıñ işaretleri</string>
+    <string name="video_gesture_seek">Yerini deñiştirmek içün parmağıñıznı taydırıñız</string>
+    <string name="video_gesture_speed">Tezleştirmek içün basıp turıñız</string>
+    <string name="video_gesture_volume">Sesni sazla</string>
+    <string name="video_gesture_brightness">Yarıqlıqnı sazla</string>
+    <string name="hold_playback_speed">Yüksek tezlikte oynatıla</string>
+    <string name="user_agent_for_site">User-Agent (%1$s)</string>
     <string name="ok">Yahşı</string>
-    <string name="cancel">Vazgeç</string>
+    <string name="cancel">Lâğu et</string>
     <string name="copy">Kopiyala</string>
     <string name="paste">Yapıştır</string>
 </resources>
