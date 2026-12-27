@@ -1,5 +1,6 @@
 """Build an unsigned, side-by-side Via CRH test APK. Run from the repo root:
 python3 build_crh.py via-release.apk apktool.jar
+Place Android API 33 android.jar and r8-8.3.8.jar in this directory.
 Requires Via Global 7.7.0 (20261222), Apktool 3.0.3, Java 21 and Python 3.10+.
 Align and sign Via-CRH-unsigned.apk with your personal Android test key.
 """
@@ -131,4 +132,6 @@ if __name__ == "__main__":
         folder = Path(tmp) / "via"
         subprocess.run(["java", "-jar", jar, "d", apk, "-o", folder], check=True)
         customize(folder)
+        from custom.lite import integrate
+        integrate(folder)
         subprocess.run(["java", "-jar", jar, "b", folder, "-o", "Via-CRH-unsigned.apk"], check=True)
